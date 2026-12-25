@@ -1,8 +1,14 @@
 # Study protocol: framework vs. suite design in Playwright and Selenium
 
-**Status: DRAFT.** Not yet registered. It becomes the registered protocol when
-the thresholds below are agreed, this line is replaced with a date, and the
-commit is tagged `protocol-v1`. No main-study run may start before that tag.
+**Status: registered 2026-12-25**, git tag `protocol-v1` in this repo;
+`study-v1` marks the measured code in both repos. No main-study run was made
+before these tags. The thresholds were drafted (commit 28cae91) before the
+six-variant pilot described below and were not changed after it.
+
+**Scope of this registration:** batch A, local machine: S0, S1, S2, P0, P1, P2.
+S-thesis, S3, P3, the headless shell, 4 workers, CI and the second application
+are later batches. Each is added here before it runs, and each repeats the
+batch A variants it is compared with.
 
 ## Research questions
 
@@ -34,6 +40,9 @@ These come before the main study and must be disclosed as pilot results.
 4. **When was H2 measured?** H2 reuses the H1 runs of 2026-09-08. Their logs
    show 20 s timeouts, so they ran with the raised timeout, but the change was
    committed only on 2026-09-09. The measured code was therefore uncommitted.
+   Six-variant pilot (one block, machine not idle): S0 60.6 s, S1 32.9 s,
+   S2 27.7 s, P2 48.1 s, P1 30.9 s, P0 25.9 s; all 42/42. It hints that H1 may
+   miss its threshold in two pairs. Pilot runs are not part of the main data.
 5. **No fixed waits.** `waitForTimeout` does not occur in either measured suite.
    Nothing to remove. (It exists only in lab-course exercises.)
 
@@ -48,7 +57,7 @@ All 42 tests run in every variant.
 | S1 | one per spec file, state reset | UI, per test | as S0 |
 | S2 | as S1 | once per role, cookies injected | as S0 |
 | S3 | as S2 | as S2 | shared helper, after expert review |
-| P0 | one per worker, new context per test | once per role, `storageState` | web-first |
+| P0 | one per role project, new context per test | once per role, `storageState` | web-first |
 | P1 | as P0 | UI, per test | web-first |
 | P2 | new per test | UI, per test | web-first |
 | P3 | as P0 | as P0 | manual |
@@ -61,8 +70,17 @@ S0/P2, S1/P1, S2/P0. This gives a 2 (framework) x 3 (design) layout, so the
 framework effect is estimated within a design instead of only as the residual
 of a S0 -> P0 waterfall. The waterfall stays as the main figure.
 
-Remaining mismatch, to report as a threat: S1/S2 share a browser per spec file,
-P0/P1 per worker.
+Remaining mismatches, to report as threats:
+
+- S1/S2 start 12 browsers per run (one per spec file); P0 starts 6 and P1 5,
+  because Playwright starts a new worker for each project.
+- S1/S2 reset one browser by clearing cookies and storage; P0/P1 get a new
+  context, which isolates more (cache, permissions).
+- S2 must open a page of the app before it can inject cookies.
+- Each framework passes its own command-line flags to the browser.
+
+The variants are selected with `VARIANT` (`utils/session.ts` in the Selenium
+repo, `fixtures/variants.ts` here), so all test bodies are shared.
 
 ## Controlled settings
 
@@ -76,7 +94,9 @@ P0/P1 per worker.
 | Driver | explicit path; Selenium Manager not called during runs |
 | App image | `ghcr.io/matejstrlek/uni_course_management@sha256:1b06d6b8e9a9064f7e6fada2de9894ffbf539de6683190c6cf631ccbb28ca701` |
 | App state | restarted before every run; ready after 2 consecutive 200s |
-| Other containers | stopped (Prometheus and Grafana currently start with Docker) |
+| TypeScript | types stripped, not checked, at run time (Playwright's default; ts-node set to match) |
+| Runner start | `node` directly, no npm or npx |
+| Other containers | the same idle ones throughout, recorded in `environment.json` |
 
 Playwright's default headless shell is reported as a secondary variant of P0,
 because it is what users get by default.
@@ -89,7 +109,10 @@ and OS.
 
 - n = 30 runs per variant, in blocks: each block runs every variant once, in
   random order from a recorded seed.
-- Per test, timestamps split time into browser start, login, test body, teardown.
+- Run with `benchmark/ablation/run.js`, seed 1; analysed with
+  `benchmark/ablation/analyze.js`. The PC is otherwise unused during runs.
+- Per test, timestamps split time into session (browser and context), login,
+  test body and close. The rest of the run is reported as runner time.
 - Failed runs stay in the data. Timing is reported for all runs and, separately,
   for runs without failures.
 - No variant's code changes after its first main-study run. A change restarts
@@ -103,7 +126,7 @@ and OS.
   failure rate as a table.
 - Holm correction within each family of comparisons.
 
-## Proposed thresholds (to be agreed before registration)
+## Thresholds
 
 | Hypothesis | Supported if |
 |---|---|

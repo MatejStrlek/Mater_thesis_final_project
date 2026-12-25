@@ -9,7 +9,7 @@
 const { execSync } = require('child_process');
 const http = require('http');
 
-const CONTAINER = 'uni-course-management';
+const CONTAINER = process.env.BENCH_CONTAINER || 'uni-course-management';
 const BASE_URL = process.env.BASE_URL || 'http://localhost:8081';
 const READY_TIMEOUT_MS = 90000;
 
