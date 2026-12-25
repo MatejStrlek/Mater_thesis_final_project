@@ -1,0 +1,30 @@
+{
+  "playwrightCommit": "7ded5d0bad45346431d091b6d8a3baac4e147586",
+  "seleniumCommit": "71e153dac65a52f4d6bfaa151a145f49f4ed8fd1",
+  "dirty": false,
+  "appImage": "ghcr.io/matejstrlek/uni_course_management@sha256:1b06d6b8e9a9064f7e6fada2de9894ffbf539de6683190c6cf631ccbb28ca701",
+  "otherContainers": [
+    "grafana",
+    "prometheus",
+    "uni-course-management"
+  ],
+  "playwright": "1.62.1",
+  "seleniumWebdriver": "4.48.0",
+  "mocha": "12.0.0",
+  "browser": "C:\\Users\\Matej\\AppData\\Local\\ms-playwright\\chromium-1234\\chrome-win64\\chrome.exe",
+  "chromedriver": "C:\\Users\\Matej\\.cache\\selenium\\chromedriver\\win64\\151.0.7922.138\\chromedriver.exe",
+  "chromedriverVersion": "ChromeDriver 151.0.7922.138 (41fa82442390a4d4456c78f2d69a832d5720cb27-refs/branch-heads/7922@{#2891})",
+  "node": "v24.18.0",
+  "os": "Windows_NT 10.0.26300",
+  "cpu": "AMD Ryzen 5 7600X 6-Core Processor",
+  "memoryGb": 31,
+  "variants": [
+    "S0",
+    "S1",
+    "S2",
+    "P0",
+    "P1",
+    "P2"
+  ],
+  "seed": 1
+}
