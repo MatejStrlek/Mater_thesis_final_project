@@ -1,0 +1,51 @@
+{"test":"[setup] authenticate as admin","session":264.7825,"login":494.0670000000001,"close":9.89059999999995,"body":0,"total":768.7532}
+{"test":"[setup] authenticate as professor","session":66.92060000000015,"login":292.0338999999999,"close":7.076099999999997,"body":0,"total":366.0323000000001}
+{"test":"[setup] authenticate as student","session":68.96239999999989,"login":207.95679999999993,"close":7.20049999999992,"body":0,"total":284.1217999999999}
+{"test":null,"session":156.6044,"login":0,"close":102.64859999999999,"body":0,"total":259.253}
+{"test":"[public] Login page > shows username, password, and submit button","session":255.35000000000002,"login":0.007799999999974716,"close":8.732499999999959,"body":108.28390000000002,"total":372.3742}
+{"test":"[public] Login page > shows an error on invalid credentials","session":67.2251,"login":0.0018999999999778083,"close":7.425599999999918,"body":189.82040000000006,"total":264.47299999999996}
+{"test":"[public] Login page > redirects an unauthenticated visit to a protected route to /login","session":68.69119999999998,"login":0.0017000000000280124,"close":12.741600000000062,"body":52.33600000000001,"total":133.77050000000008}
+{"test":null,"session":164.8985,"login":0,"close":104.2659000000001,"body":0,"total":269.1644000000001}
+{"test":"[shared] Language switching — admin > admin sees the dashboard translated in all 3 supported languages","session":239.67679999999996,"login":0.011500000000069122,"close":9.8125,"body":551.1438999999999,"total":800.6447}
+{"test":"[shared] Language switching — professor > professor sees the dashboard translated in all 3 supported languages","session":68.25710000000004,"login":0.0015999999998257408,"close":7.2736999999999625,"body":407.5835000000002,"total":483.1159}
+{"test":"[shared] Language switching — student > student sees the dashboard translated in all 3 supported languages","session":74.46679999999992,"login":0.0027999999999792635,"close":7.620600000000195,"body":401.3307,"total":483.4209000000001}
+{"test":"[shared] Language persistence > locale persists across navigation without a ?lang= param","session":65.3757999999998,"login":0.002199999999902502,"close":7.920000000000073,"body":415.86310000000003,"total":489.1610999999998}
+{"test":"[shared] Content-bearing page localization > admin sees the course list page translated","session":73.64480000000003,"login":0.0018999999997504347,"close":7.210399999999936,"body":465.08370000000014,"total":545.9407999999999}
+{"test":"[shared] Content-bearing page localization > student sees the course materials page translated","session":70.06140000000005,"login":0.001900000000205182,"close":8.080500000000029,"body":456.6498999999999,"total":534.7937000000002}
+{"test":"[shared] Student course content viewing > admin publishes content, then a student can view it","session":73.26290000000017,"login":0.002199999999902502,"close":9.412400000000162,"body":1132.3705999999997,"total":1215.0481}
+{"test":null,"session":145.3985,"login":0,"close":130.98620000000028,"body":0,"total":276.3847000000003}
+{"test":"[admin] Admin course content management > creates a new content item","session":248.3888,"login":0.008199999999987995,"close":11.129200000000083,"body":489.25449999999995,"total":748.7807}
+{"test":"[admin] Admin course content management > edits an existing content item","session":69.46949999999993,"login":0.002100000000154978,"close":10.117500000000064,"body":531.8747999999998,"total":611.4639}
+{"test":"[admin] Admin course content management > deletes a content item","session":74.95489999999995,"login":0.001900000000205182,"close":8.463999999999942,"body":338.32230000000004,"total":421.74310000000014}
+{"test":"[admin] Admin course content management > toggles publish status on a content item","session":72.3735999999999,"login":0.0017000000002553861,"close":7.294499999999971,"body":445.5234999999998,"total":525.1932999999999}
+{"test":"[admin] Admin course management > lists seeded courses","session":65.15239999999994,"login":0.002300000000104774,"close":7.9538000000002285,"body":334.6650999999997,"total":407.7736}
+{"test":"[admin] Admin course management > creates a new course","session":70.58140000000003,"login":0.001900000000205182,"close":10.98759999999993,"body":380.3013000000001,"total":461.87220000000025}
+{"test":"[admin] Admin course management > edits an existing course","session":73.58629999999994,"login":0.002199999999902502,"close":7.179399999999987,"body":493.5132000000003,"total":574.2811000000002}
+{"test":"[admin] Admin course management > deletes a course","session":66.55499999999938,"login":0.0020000000004074536,"close":7.356799999999566,"body":335.8274000000001,"total":409.7411999999995}
+{"test":"[admin] Admin schedule management > creates a new schedule entry","session":65.47179999999935,"login":0.0036000000000058208,"close":9.561599999999999,"body":339.1838000000007,"total":414.22080000000005}
+{"test":"[admin] Admin schedule management > edits an existing schedule entry","session":69.96199999999953,"login":0.0024000000003070454,"close":7.932999999999993,"body":448.59060000000045,"total":526.4880000000003}
+{"test":"[admin] Admin schedule management > deletes a schedule entry","session":65.54520000000048,"login":0.0009999999992942321,"close":7.074500000000626,"body":298.91679999999997,"total":371.53750000000036}
+{"test":"[admin] Admin user management > creates a new user","session":66.11309999999958,"login":0.001299999999901047,"close":7.553600000000188,"body":407.29020000000037,"total":480.95820000000003}
+{"test":"[admin] Admin user management > edits an existing user","session":68.84140000000025,"login":0.0010999999994965037,"close":9.61160000000018,"body":557.6556,"total":636.1097}
+{"test":"[admin] Admin user management > deletes a user","session":69.83249999999953,"login":0.001299999999901047,"close":7.45719999999983,"body":386.85140000000047,"total":464.1423999999997}
+{"test":"[admin] Admin user management > filters the user list by role","session":67.79449999999997,"login":0.0009000000000014552,"close":6.416400000000067,"body":212.48769999999968,"total":286.6994999999997}
+{"test":null,"session":150.3275,"login":0,"close":106.16060000000016,"body":0,"total":256.48810000000014}
+{"test":"[professor] Professor course content management > creates a new content item","session":265.8737,"login":0.01959999999996853,"close":11.676500000000033,"body":1262.6632999999997,"total":1540.2331}
+{"test":"[professor] Professor course content management > edits an existing content item","session":67.22180000000003,"login":0.0018999999999778083,"close":12.651200000000244,"body":1250.0581,"total":1329.9330000000002}
+{"test":"[professor] Professor course content management > deletes a content item via the confirm modal","session":68.93939999999975,"login":0.0016000000000531145,"close":7.8104000000003,"body":1125.1896000000002,"total":1201.9410000000003}
+{"test":"[professor] Professor course content management > toggles publish status on a content item","session":69.49779999999919,"login":0.0018000000000029104,"close":9.823500000000422,"body":1213.1677,"total":1292.4907999999996}
+{"test":"[professor] Professor course list > shows only courses the professor teaches","session":64.85129999999936,"login":0.002199999999902502,"close":6.592200000000048,"body":139.51130000000012,"total":210.95699999999943}
+{"test":"[professor] Professor course list > redirects with an unauthorized error when accessing another professor's roster","session":67.55649999999969,"login":0.001900000000205182,"close":7.28650000000016,"body":110.23070000000007,"total":185.07560000000012}
+{"test":"[professor] Professor grading — pre-seeded grade > shows a pre-seeded grade for a still-active enrollment","session":69.21619999999984,"login":0.0016999999998006388,"close":7.770599999999831,"body":190.7443000000003,"total":267.73279999999977}
+{"test":"[professor] Professor grading > grading a student completes their enrollment and removes them from the active roster","session":65.90650000000005,"login":0.001999999999497959,"close":8.39680000000044,"body":245.98909999999978,"total":320.29439999999977}
+{"test":"[professor] Professor grading > exports the course roster as a CSV download","session":65.00950000000012,"login":0.0037000000002080924,"close":13.119000000000597,"body":295.6789999999992,"total":373.8112000000001}
+{"test":null,"session":155.59199999999998,"login":0,"close":178.47520000000077,"body":0,"total":334.06720000000075}
+{"test":"[student] Student course enrollment > can enroll in an available course","session":247.35450000000003,"login":0.012100000000032196,"close":9.795200000000023,"body":288.1252999999999,"total":545.2871}
+{"test":"[student] Student course enrollment > can drop an enrolled course","session":68.1223,"login":0.0014999999999645297,"close":6.578000000000202,"body":269.3902999999999,"total":344.0921000000001}
+{"test":"[student] student is blocked from the admin dashboard (/admin/dashboard)","session":64.80569999999989,"login":0.0017000000000280124,"close":5.859399999999823,"body":98.79930000000013,"total":169.46609999999987}
+{"test":"[student] student is blocked from the admin course list (/admin/courses)","session":67.59399999999982,"login":0.00200000000018008,"close":11.578499999999849,"body":104.91930000000002,"total":184.09379999999987}
+{"test":"[student] student is blocked from the admin user management (/admin/users)","session":66.84310000000005,"login":0.002200000000129876,"close":6.998000000000047,"body":102.5831999999998,"total":176.42650000000003}
+{"test":"[student] student is blocked from the admin schedule (/admin/schedule)","session":72.39200000000005,"login":0.002199999999902502,"close":7.633100000000013,"body":104.84280000000012,"total":184.8701000000001}
+{"test":"[student] student is blocked from the professor course list (/professor/courses)","session":72.3261,"login":0.0018000000000029104,"close":6.759100000000217,"body":106.4239,"total":185.51090000000022}
+{"test":"[student] student is blocked from the professor schedule (/professor/schedule)","session":70.87660000000005,"login":0.001900000000205182,"close":6.701599999999871,"body":98.34439999999995,"total":175.92450000000008}
+{"test":null,"session":149.93200000000002,"login":0,"close":102.91319999999996,"body":0,"total":252.84519999999998}

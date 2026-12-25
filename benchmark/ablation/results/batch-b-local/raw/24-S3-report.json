@@ -1,0 +1,774 @@
+{
+  "stats": {
+    "suites": 14,
+    "tests": 42,
+    "passes": 42,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-12-25T21:19:22.406Z",
+    "end": "2026-12-25T21:19:45.957Z",
+    "duration": 23551
+  },
+  "tests": [
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Admin course content management creates a new content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 481,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Admin course content management edits an existing content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item",
+      "fullTitle": "Admin course content management deletes a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 277,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Admin course content management toggles publish status on a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 324,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "lists seeded courses",
+      "fullTitle": "Admin course management lists seeded courses",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "creates a new course",
+      "fullTitle": "Admin course management creates a new course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 264,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing course",
+      "fullTitle": "Admin course management edits an existing course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 431,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a course",
+      "fullTitle": "Admin course management deletes a course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 270,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new schedule entry",
+      "fullTitle": "Admin schedule management creates a new schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 271,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing schedule entry",
+      "fullTitle": "Admin schedule management edits an existing schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 375,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a schedule entry",
+      "fullTitle": "Admin schedule management deletes a schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 279,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new user",
+      "fullTitle": "Admin user management creates a new user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 429,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing user",
+      "fullTitle": "Admin user management edits an existing user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 586,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a user",
+      "fullTitle": "Admin user management deletes a user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "filters the user list by role",
+      "fullTitle": "Admin user management filters the user list by role",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 165,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Professor course content management creates a new content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 288,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Professor course content management edits an existing content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 347,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item via the confirm modal",
+      "fullTitle": "Professor course content management deletes a content item via the confirm modal",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 440,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Professor course content management toggles publish status on a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 300,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows only courses the professor teaches",
+      "fullTitle": "Professor course list shows only courses the professor teaches",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\courses.spec.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "redirects with an unauthorized error when accessing another professor's roster",
+      "fullTitle": "Professor course list redirects with an unauthorized error when accessing another professor's roster",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\courses.spec.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "shows a pre-seeded grade for a still-active enrollment",
+      "fullTitle": "Professor grading shows a pre-seeded grade for a still-active enrollment",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 133,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "grading a student completes their enrollment and removes them from the active roster",
+      "fullTitle": "Professor grading grading a student completes their enrollment and removes them from the active roster",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 179,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "exports the course roster as a CSV download",
+      "fullTitle": "Professor grading exports the course roster as a CSV download",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 202,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows username, password, and submit fields",
+      "fullTitle": "Login page shows username, password, and submit fields",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "shows an error on invalid credentials",
+      "fullTitle": "Login page shows an error on invalid credentials",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 202,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "redirects an unauthenticated visit to a protected route to /login",
+      "fullTitle": "Login page redirects an unauthenticated visit to a protected route to /login",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "admin sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching admin sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 1120,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 286,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "sivanovic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching sivanovic sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 282,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "locale persists across navigation without a ?lang= param",
+      "fullTitle": "Language persistence locale persists across navigation without a ?lang= param",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 356,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin sees the course list page translated",
+      "fullTitle": "Content-bearing page localization admin sees the course list page translated",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 321,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student sees the course materials page translated",
+      "fullTitle": "Content-bearing page localization student sees the course materials page translated",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 352,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin publishes content, then a student can view it",
+      "fullTitle": "Student course content viewing admin publishes content, then a student can view it",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\student-content.spec.ts",
+      "duration": 1307,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can enroll in an available course",
+      "fullTitle": "Student course enrollment can enroll in an available course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\courses.spec.ts",
+      "duration": 168,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can drop an enrolled course",
+      "fullTitle": "Student course enrollment can drop an enrolled course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\courses.spec.ts",
+      "duration": 153,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin dashboard (/admin/dashboard)",
+      "fullTitle": "Student permissions student is blocked from the admin dashboard (/admin/dashboard)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 763,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin course list (/admin/courses)",
+      "fullTitle": "Student permissions student is blocked from the admin course list (/admin/courses)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 46,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin user management (/admin/users)",
+      "fullTitle": "Student permissions student is blocked from the admin user management (/admin/users)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 92,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin schedule (/admin/schedule)",
+      "fullTitle": "Student permissions student is blocked from the admin schedule (/admin/schedule)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 45,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor course list (/professor/courses)",
+      "fullTitle": "Student permissions student is blocked from the professor course list (/professor/courses)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 47,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor schedule (/professor/schedule)",
+      "fullTitle": "Student permissions student is blocked from the professor schedule (/professor/schedule)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 52,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [],
+  "passes": [
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Admin course content management creates a new content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 481,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Admin course content management edits an existing content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item",
+      "fullTitle": "Admin course content management deletes a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 277,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Admin course content management toggles publish status on a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\content.spec.ts",
+      "duration": 324,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "lists seeded courses",
+      "fullTitle": "Admin course management lists seeded courses",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "creates a new course",
+      "fullTitle": "Admin course management creates a new course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 264,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing course",
+      "fullTitle": "Admin course management edits an existing course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 431,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a course",
+      "fullTitle": "Admin course management deletes a course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\courses.spec.ts",
+      "duration": 270,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new schedule entry",
+      "fullTitle": "Admin schedule management creates a new schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 271,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing schedule entry",
+      "fullTitle": "Admin schedule management edits an existing schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 375,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a schedule entry",
+      "fullTitle": "Admin schedule management deletes a schedule entry",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\schedule.spec.ts",
+      "duration": 279,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new user",
+      "fullTitle": "Admin user management creates a new user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 429,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing user",
+      "fullTitle": "Admin user management edits an existing user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 586,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a user",
+      "fullTitle": "Admin user management deletes a user",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 438,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "filters the user list by role",
+      "fullTitle": "Admin user management filters the user list by role",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\admin\\users.spec.ts",
+      "duration": 165,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Professor course content management creates a new content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 288,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Professor course content management edits an existing content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 347,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item via the confirm modal",
+      "fullTitle": "Professor course content management deletes a content item via the confirm modal",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 440,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Professor course content management toggles publish status on a content item",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\content.spec.ts",
+      "duration": 300,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows only courses the professor teaches",
+      "fullTitle": "Professor course list shows only courses the professor teaches",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\courses.spec.ts",
+      "duration": 10,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "redirects with an unauthorized error when accessing another professor's roster",
+      "fullTitle": "Professor course list redirects with an unauthorized error when accessing another professor's roster",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\courses.spec.ts",
+      "duration": 37,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "shows a pre-seeded grade for a still-active enrollment",
+      "fullTitle": "Professor grading shows a pre-seeded grade for a still-active enrollment",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 133,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "grading a student completes their enrollment and removes them from the active roster",
+      "fullTitle": "Professor grading grading a student completes their enrollment and removes them from the active roster",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 179,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "exports the course roster as a CSV download",
+      "fullTitle": "Professor grading exports the course roster as a CSV download",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\professor\\grading.spec.ts",
+      "duration": 202,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows username, password, and submit fields",
+      "fullTitle": "Login page shows username, password, and submit fields",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 26,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "shows an error on invalid credentials",
+      "fullTitle": "Login page shows an error on invalid credentials",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 202,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "redirects an unauthenticated visit to a protected route to /login",
+      "fullTitle": "Login page redirects an unauthenticated visit to a protected route to /login",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\public\\login.spec.ts",
+      "duration": 34,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "admin sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching admin sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 1120,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 286,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "sivanovic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching sivanovic sees the dashboard translated in all 3 supported languages",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 282,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "locale persists across navigation without a ?lang= param",
+      "fullTitle": "Language persistence locale persists across navigation without a ?lang= param",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 356,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin sees the course list page translated",
+      "fullTitle": "Content-bearing page localization admin sees the course list page translated",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 321,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student sees the course materials page translated",
+      "fullTitle": "Content-bearing page localization student sees the course materials page translated",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\localization.spec.ts",
+      "duration": 352,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin publishes content, then a student can view it",
+      "fullTitle": "Student course content viewing admin publishes content, then a student can view it",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\shared\\student-content.spec.ts",
+      "duration": 1307,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can enroll in an available course",
+      "fullTitle": "Student course enrollment can enroll in an available course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\courses.spec.ts",
+      "duration": 168,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can drop an enrolled course",
+      "fullTitle": "Student course enrollment can drop an enrolled course",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\courses.spec.ts",
+      "duration": 153,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin dashboard (/admin/dashboard)",
+      "fullTitle": "Student permissions student is blocked from the admin dashboard (/admin/dashboard)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 763,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin course list (/admin/courses)",
+      "fullTitle": "Student permissions student is blocked from the admin course list (/admin/courses)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 46,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin user management (/admin/users)",
+      "fullTitle": "Student permissions student is blocked from the admin user management (/admin/users)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 92,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin schedule (/admin/schedule)",
+      "fullTitle": "Student permissions student is blocked from the admin schedule (/admin/schedule)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 45,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor course list (/professor/courses)",
+      "fullTitle": "Student permissions student is blocked from the professor course list (/professor/courses)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 47,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor schedule (/professor/schedule)",
+      "fullTitle": "Student permissions student is blocked from the professor schedule (/professor/schedule)",
+      "file": "C:\\Users\\Matej\\Desktop\\Algebra\\Diplomski\\Selenium-masters-thesis-code-s3\\tests\\student\\permissions.spec.ts",
+      "duration": 52,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    }
+  ]
+}
