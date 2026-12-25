@@ -16,7 +16,9 @@ const has = (...vs) => vs.every((v) => by[v]);
 
 const PAIRS = [['S0', 'P2'], ['S1', 'P1'], ['S2', 'P0']].filter((p) => has(...p));
 const DESIGN = [['S0', 'S1'], ['S1', 'S2'], ['S0', 'S2'], ['P2', 'P1'], ['P1', 'P0'], ['P2', 'P0']].filter((p) => has(...p));
-const WATERFALL = ['S0', 'S1', 'S2', 'P0'];
+// Batch B (protocol amendment 1): the waiting strategy, a Holm family of its own.
+const WAITING = [['S2', 'S3'], ['P3', 'P0'], ['S3', 'P0']].filter((p) => has(...p));
+const WATERFALL = has('S3') ? ['S0', 'S1', 'S2', 'S3', 'P0'] : ['S0', 'S1', 'S2', 'P0'];
 const PHASES = ['session', 'login', 'body', 'close', 'runner'];
 
 const wall = (v, clean = false) => by[v].filter((r) => !clean || r.notPassed === 0).map((r) => r.wallMs);
@@ -59,11 +61,35 @@ table(TIME_HEAD, timeRows(framework));
 out.push('## Design effect, same framework (H1b)');
 table(TIME_HEAD, timeRows(design));
 
+if (WAITING.length) {
+  out.push('## Waiting strategy (secondary)');
+  table(TIME_HEAD.slice(0, -1), timeRows(compareTime(WAITING)).map((row) => row.slice(0, -1)));
+}
+
+if (runs.every((r) => r.resources)) {
+  const m = (v, key) => median(by[v].map((r) => r.resources[key]));
+  out.push('## CPU and memory of the test side (median per run)');
+  table(['Variant', 'CPU time (s)', 'Mean cores', 'Peak cores', 'Mean RAM (MB)', 'Peak RAM (MB)'], Object.keys(by).sort().map((v) => [
+    v, m(v, 'cpuSeconds').toFixed(1), m(v, 'meanCores').toFixed(2), m(v, 'peakCores').toFixed(2), m(v, 'meanMemoryMb').toFixed(0), m(v, 'peakMemoryMb').toFixed(0),
+  ]));
+}
+
 if (has(...WATERFALL)) {
   const m = WATERFALL.map((v) => median(wall(v)));
   const gap = m[0] - m.at(-1);
   out.push('## Waterfall from S0 to P0');
   table(['Step', 'Saved (s)', 'Share of gap'], WATERFALL.slice(1).map((v, i) => [`${WATERFALL[i]} → ${v}`, s(m[i] - m[i + 1]), pct((m[i] - m[i + 1]) / gap)]));
+}
+
+// Descriptive only: a shift during the study shows here, not in the pooled medians.
+const blocks = Math.max(...runs.map((r) => r.block));
+if (blocks >= 3) {
+  const third = (v, k) => median(by[v].filter((r) => Math.ceil((r.block * 3) / blocks) === k).map((r) => r.wallMs));
+  out.push('## Drift check (per third of the blocks)');
+  table(['', 'First', 'Middle', 'Last'], [
+    ...Object.keys(by).sort().map((v) => [`${v}, median s`, ...[1, 2, 3].map((k) => s(third(v, k)))]),
+    ...PAIRS.map(([a, b]) => [`${a} → ${b}, reduction`, ...[1, 2, 3].map((k) => pct(1 - third(b, k) / third(a, k)))]),
+  ]);
 }
 
 const failing = (v) => by[v].filter((r) => r.notPassed > 0).length;

@@ -10,7 +10,7 @@
  * <dir>/runs.jsonl; rerunning the same command resumes after the last one.
  * --allow-dirty is for pilots only: main-study runs need committed code.
  */
-const { spawnSync, execFileSync } = require('child_process');
+const { spawn, execFileSync } = require('child_process');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -20,17 +20,20 @@ process.env.BASE_URL ||= 'http://localhost:8082';
 process.env.BENCH_CONTAINER ||= 'ucm-bench';
 const { restartContainer, waitReady, CONTAINER, BASE_URL } = require('../lib/container');
 const { RELATIVE_SPECS } = require('../lib/comparable-specs');
+const { startSampler } = require('../lib/resources');
 const { chromium } = require('@playwright/test');
 
 const PLAYWRIGHT_DIR = path.resolve(__dirname, '..', '..');
 const SELENIUM_DIR = path.resolve(PLAYWRIGHT_DIR, '..', 'Selenium-masters-thesis-code');
+// Worktree of the Selenium repo, branch article-s3: S2 with a shared wait helper.
+const S3_DIR = `${SELENIUM_DIR}-s3`;
 const EXPECTED_TESTS = 42;
 
 const { values: args } = parseArgs({
   options: {
     out: { type: 'string' },
     blocks: { type: 'string', default: '30' },
-    variants: { type: 'string', default: 'S0,S1,S2,P0,P1,P2' },
+    variants: { type: 'string', default: 'S0,S1,S2,S3,P0,P1,P2,P3' },
     seed: { type: 'string', default: '1' },
     'allow-dirty': { type: 'boolean', default: false },
   },
@@ -75,7 +78,8 @@ function environment() {
   return {
     playwrightCommit: git(PLAYWRIGHT_DIR, 'rev-parse', 'HEAD'),
     seleniumCommit: git(SELENIUM_DIR, 'rev-parse', 'HEAD'),
-    dirty: [PLAYWRIGHT_DIR, SELENIUM_DIR].some((d) => git(d, 'status', '--porcelain', '--untracked-files=no') !== ''),
+    s3Commit: git(S3_DIR, 'rev-parse', 'HEAD'),
+    dirty: [PLAYWRIGHT_DIR, SELENIUM_DIR, S3_DIR].some((d) => git(d, 'status', '--porcelain', '--untracked-files=no') !== ''),
     appImage: execFileSync('docker', ['inspect', CONTAINER, '--format', '{{.Config.Image}}'], { encoding: 'utf-8' }).trim(),
     otherContainers: execFileSync('docker', ['ps', '--format', '{{.Names}}'], { encoding: 'utf-8' })
       .trim().split('\n').filter((n) => n !== CONTAINER),
@@ -105,7 +109,7 @@ function command(variant, reportFile) {
     };
   }
   return {
-    cwd: SELENIUM_DIR,
+    cwd: variant === 'S3' ? S3_DIR : SELENIUM_DIR,
     argv: ['node_modules/mocha/bin/mocha.js', '--retries', '0', '--reporter', 'json', '--reporter-option', `output=${reportFile}`],
     // Playwright strips types without checking them; do the same here.
     env: { TS_NODE_TRANSPILE_ONLY: 'true' },
@@ -141,7 +145,21 @@ function readResults(variant, reportFile) {
   return results;
 }
 
-async function runOnce(variant, block, order, env) {
+/** Runs one suite to its end, measuring wall time, CPU and memory. */
+async function measure(argv, options, sampler) {
+  const t = performance.now();
+  const child = spawn(process.execPath, argv, { ...options, stdio: ['ignore', 'pipe', 'pipe'] });
+  sampler.start(child.pid);
+  let stdout = '';
+  let stderr = '';
+  child.stdout.setEncoding('utf-8').on('data', (d) => (stdout += d));
+  child.stderr.setEncoding('utf-8').on('data', (d) => (stderr += d));
+  const exitCode = await new Promise((resolve, reject) => child.on('error', reject).on('close', resolve));
+  const wallMs = Math.round(performance.now() - t);
+  return { wallMs, exitCode, stdout, stderr, resources: await sampler.stop() };
+}
+
+async function runOnce(variant, block, order, env, sampler) {
   restartContainer();
   await waitReady();
   const id = `${String(block).padStart(2, '0')}-${variant}`;
@@ -152,18 +170,14 @@ async function runOnce(variant, block, order, env) {
   for (const f of Object.values(files)) fs.rmSync(f, { force: true }); // leftovers of an interrupted run
   const { cwd, argv, env: extra } = command(variant, files.report);
   const startedAt = new Date().toISOString();
-  const t = performance.now();
-  const result = spawnSync(process.execPath, argv, {
+  const { wallMs, exitCode, stdout, stderr, resources } = await measure(argv, {
     cwd,
-    encoding: 'utf-8',
-    maxBuffer: 2 ** 28,
     env: {
       ...process.env, ...extra, CI: 'true', HEADLESS: 'true', BASE_URL, VARIANT: variant,
       TIMING_FILE: files.timing, CHROME_BINARY: env.browser, CHROMEDRIVER: env.chromedriver,
     },
-  });
-  const wallMs = Math.round(performance.now() - t);
-  fs.writeFileSync(files.log, `${result.stdout}\n--- stderr ---\n${result.stderr}`);
+  }, sampler);
+  fs.writeFileSync(files.log, `${stdout}\n--- stderr ---\n${stderr}`);
 
   const tests = readResults(variant, files.report);
   const failures = tests.filter((x) => !x.passed).map(({ test, error }) => ({ test, error: error?.slice(0, 500) }));
@@ -179,7 +193,7 @@ async function runOnce(variant, block, order, env) {
   // Everything outside the tests: runner startup, compilation, final shutdown.
   phases.runner = wallMs - phases.session - phases.login - phases.close - phases.body;
 
-  return { variant, block, order, startedAt, wallMs, exitCode: result.status, passed, notPassed: EXPECTED_TESTS - passed, failures, phases };
+  return { variant, block, order, startedAt, wallMs, exitCode, passed, notPassed: EXPECTED_TESTS - passed, failures, phases, resources };
 }
 
 async function main() {
@@ -205,16 +219,18 @@ async function main() {
       : [],
   );
 
+  const sampler = await startSampler();
   const next = random(env.seed);
   for (let block = 1; block <= Number(args.blocks); block++) {
     const order = shuffled(variants, next);
     for (const [i, variant] of order.entries()) {
       if (done.has(`${block}/${variant}`)) continue;
-      const r = await runOnce(variant, block, i + 1, env);
+      const r = await runOnce(variant, block, i + 1, env, sampler);
       fs.appendFileSync(RUNS_FILE, JSON.stringify(r) + '\n');
-      console.log(`${r.startedAt} block ${block} ${variant}: ${r.wallMs} ms, ${r.passed}/${EXPECTED_TESTS} passed`, JSON.stringify(r.phases));
+      console.log(`${r.startedAt} block ${block} ${variant}: ${r.wallMs} ms, ${r.passed}/${EXPECTED_TESTS} passed`, JSON.stringify(r.phases), JSON.stringify(r.resources));
     }
   }
+  sampler.close();
 }
 
 main().catch((err) => {

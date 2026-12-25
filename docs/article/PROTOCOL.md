@@ -5,8 +5,39 @@
 before these tags. The thresholds were drafted (commit 28cae91) before the
 six-variant pilot described below and were not changed after it.
 
-**Scope of this registration:** batch A, local machine: S0, S1, S2, P0, P1, P2.
-S-thesis, S3, P3, the headless shell, 4 workers, CI and the second application
+**Amendment 1, 2026-12-25** (tag `protocol-v2`), made after seeing the results of
+batch A and before its repeat:
+
+- **What happened.** Batch A (`results/batch-a-local`, 180 runs, no failures)
+  shifted partway. From about 13:59 to 15:14 local time (blocks 12-27, plus the
+  last run of block 11) the Selenium variants were slower: S0 by about 2 s, S1
+  by 5 s, S2 by 3 s. The Playwright variants were not. Windows logged session
+  state changes at 13:58:57 and 15:13:53, matching both ends. The likely
+  trigger is the screen turning off or locking; this is not confirmed.
+- **Why it matters.** S2 -> P0 is 13.0 % in the full batch but 2.5 % outside the
+  shifted blocks, so the H1 verdict depends on them.
+- **Change.** All variants are measured again as batch B
+  (`results/batch-b-local`), with the screen on and unlocked throughout. n, seed,
+  the original comparisons, their analysis and thresholds are unchanged.
+- **Added: S3 and P3**, so batch B has 8 variants and 240 runs. Definitions are
+  under "Variants". S2 -> S3, P3 -> P0 and S3 -> P0 are secondary comparisons of
+  the waiting strategy, a Holm family of their own, with no threshold. S3 has not
+  had its expert review yet; if the review changes it, S2 and S3 are repeated.
+- **Added: CPU and memory** of the test side, sampled every 500 ms over the
+  run's whole process tree (runner, drivers, browsers; not the app container).
+  Memory is private bytes, so pages shared by browser processes count once.
+- **Pilot of batch B**, not part of the data: one run of each variant (all 42/42):
+  S0 61.5 s, S1 32.4 s, S2 30.3 s, S3 26.4 s, P2 43.7 s, P1 29.1 s, P0 27.6 s,
+  P3 31.6 s. Four more runs each of P0 and P3 had medians of 26.3 s and 26.7 s.
+- **Reporting.** Batch B is the primary data set. Batch A is reported in full
+  beside it, with this explanation; the two are not pooled and no blocks are
+  dropped from either.
+- **Drift check.** Medians per third of the blocks are reported for each
+  variant. This is descriptive and does not change a verdict.
+
+**Scope of this registration:** batches A and B, local machine: S0-S3, P0-P3
+(S3 and P3 in batch B only).
+S-initial, the headless shell, 4 workers, CI and the second application
 are later batches. Each is added here before it runs, and each repeats the
 batch A variants it is compared with.
 
@@ -22,12 +53,12 @@ batch A variants it is compared with.
 
 These come before the main study and must be disclosed as pilot results.
 
-1. **Login race in the thesis Selenium suite.** 32 of 42 tests clicked "Login"
+1. **Login race in the initial Selenium suite.** 32 of 42 tests clicked "Login"
    and navigated away without waiting for the login to finish, which can cancel
    it. The test then lands on `/login` and waits until timeout. Playwright's
    suite waits (`expectLoggedIn` in `auth.setup.ts`), so the suites were not
    equivalent.
-   - Thesis data: all 15 failures are in those 32 tests, none in the other 10.
+   - Earlier data (15 runs): all 15 failures are in those 32 tests, none in the other 10.
    - Rerun with retries off: 17 of 42 failed, all among those 32.
    - Same run with only the wait added (one line per spec file, 9 files):
      0 of 42 failed. One run each, eight parallel groups.
@@ -52,15 +83,15 @@ All 42 tests run in every variant.
 
 | ID | Browser | Login | Waiting |
 |---|---|---|---|
-| S-thesis | new per test | UI, per test, **race present** | as in thesis |
+| S-initial | new per test | UI, per test, **race present** | as in the initial suite |
 | S0 | new per test | UI, per test | explicit, per page object |
 | S1 | one per spec file, state reset | UI, per test | as S0 |
 | S2 | as S1 | once per role, cookies injected | as S0 |
-| S3 | as S2 | as S2 | shared helper, after expert review |
+| S3 | as S2 | as S2 | one shared helper: 50 ms polling instead of the default 200 ms, retries on stale elements |
 | P0 | one per role project, new context per test | once per role, `storageState` | web-first |
 | P1 | as P0 | UI, per test | web-first |
 | P2 | new per test | UI, per test | web-first |
-| P3 | as P0 | as P0 | manual |
+| P3 | as P0 | as P0 | shared helper: explicit wait, then one plain check |
 
 "Login" applies to the 32 role tests. The 10 public and shared tests manage
 their own login in every variant, in both frameworks.
@@ -80,7 +111,9 @@ Remaining mismatches, to report as threats:
 - Each framework passes its own command-line flags to the browser.
 
 The variants are selected with `VARIANT` (`utils/session.ts` in the Selenium
-repo, `fixtures/variants.ts` here), so all test bodies are shared.
+repo, `fixtures/variants.ts` here), so all test bodies are shared. S3 is the exception:
+it replaces every explicit wait in the page objects and in three specs, so it is a
+branch of its own (`article-s3`), whose diff is the cost of that step.
 
 ## Controlled settings
 
@@ -110,7 +143,8 @@ and OS.
 - n = 30 runs per variant, in blocks: each block runs every variant once, in
   random order from a recorded seed.
 - Run with `benchmark/ablation/run.js`, seed 1; analysed with
-  `benchmark/ablation/analyze.js`. The PC is otherwise unused during runs.
+  `benchmark/ablation/analyze.js`. The PC is otherwise unused during runs,
+  with the screen on and unlocked.
 - Per test, timestamps split time into session (browser and context), login,
   test body and close. The rest of the run is reported as runner time.
 - Failed runs stay in the data. Timing is reported for all runs and, separately,

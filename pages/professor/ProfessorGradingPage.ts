@@ -1,4 +1,5 @@
-import { expect, type Download, type Locator } from '@playwright/test';
+import type { Download, Locator } from '@playwright/test';
+import { expect } from '../../utils/expect';
 import { BasePage } from '../BasePage';
 
 /**

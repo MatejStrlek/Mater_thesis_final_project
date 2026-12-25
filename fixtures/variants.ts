@@ -11,12 +11,14 @@ import { primaryUsers, type Role } from '../utils/test-data';
  *   P0  one browser per worker, new context per test, storageState login
  *   P1  as P0, but UI login in every role test (config drops storageState)
  *   P2  as P1, but a new browser per test
+ *   P3  as P0, but manual waits instead of web-first assertions (utils/expect.ts)
  *
  * With TIMING_FILE set, one JSON line per test splits its time into session
  * (browser/context/page), login, close and body (the rest, including hooks),
  * the same phases the Selenium suite records in utils/timing.ts.
  */
 const variant = process.env.VARIANT;
+const reusesLogin = (v?: string) => v === 'P0' || v === 'P3';
 
 type Clock = { session: number; login: number; close: number; bodyEnd: number };
 
@@ -75,7 +77,7 @@ const timedTest = base.extend<{ clock: Clock }, object>({
   page: async ({ clock, page }, use, testInfo) => {
     const ready = performance.now();
     clock.session = ready - clock.session;
-    if (variant !== 'P0') await loginAsProjectRole(page, testInfo.project.name);
+    if (!reusesLogin(variant)) await loginAsProjectRole(page, testInfo.project.name);
     clock.login = performance.now() - ready;
     await use(page);
     clock.bodyEnd = performance.now();
@@ -98,6 +100,7 @@ function select() {
       return base;
     case 'P0':
     case 'P1':
+    case 'P3':
       return timedTest;
     case 'P2':
       return browserPerTest;

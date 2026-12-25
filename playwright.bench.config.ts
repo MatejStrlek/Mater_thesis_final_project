@@ -7,7 +7,7 @@ import base from './playwright.config';
  * benchmark/ablation/run.js, which sets VARIANT.
  */
 const timeout = 10_000;
-const reuseLogin = process.env.VARIANT === 'P0';
+const reuseLogin = ['P0', 'P3'].includes(process.env.VARIANT ?? '');
 const projects = ['setup', 'public', 'admin', 'professor', 'student', 'shared'];
 
 export default defineConfig({
