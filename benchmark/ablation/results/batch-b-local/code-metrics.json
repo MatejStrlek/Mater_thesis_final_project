@@ -1,0 +1,1054 @@
+{
+  "variants": {
+    "S0": {
+      "files": 32,
+      "sloc": 1286,
+      "tokens": 10934,
+      "functions": 187,
+      "decisions": 36,
+      "locators": 75,
+      "labelCalls": 30,
+      "kinds": {
+        "xpath": 14,
+        "css": 7,
+        "testid": 54
+      },
+      "areas": {
+        "pages": {
+          "sloc": 578,
+          "tokens": 5692,
+          "functions": 105,
+          "decisions": 21,
+          "locators": 71,
+          "labelCalls": 30,
+          "kinds": {
+            "xpath": 11,
+            "css": 7,
+            "testid": 53
+          }
+        },
+        "tests": {
+          "sloc": 598,
+          "tokens": 4493,
+          "functions": 74,
+          "decisions": 7,
+          "locators": 4,
+          "labelCalls": 0,
+          "kinds": {
+            "xpath": 3,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 20,
+          "tokens": 76,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "support": {
+          "sloc": 90,
+          "tokens": 673,
+          "functions": 8,
+          "decisions": 8,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 32,
+        "sloc": 1286,
+        "tokens": 10934,
+        "functions": 187,
+        "decisions": 36,
+        "locators": 75,
+        "labelCalls": 30,
+        "kinds": {
+          "xpath": 14,
+          "css": 7,
+          "testid": 54
+        },
+        "areas": {
+          "pages": {
+            "sloc": 578,
+            "tokens": 5692,
+            "functions": 105,
+            "decisions": 21,
+            "locators": 71,
+            "labelCalls": 30,
+            "kinds": {
+              "xpath": 11,
+              "css": 7,
+              "testid": 53
+            }
+          },
+          "tests": {
+            "sloc": 598,
+            "tokens": 4493,
+            "functions": 74,
+            "decisions": 7,
+            "locators": 4,
+            "labelCalls": 0,
+            "kinds": {
+              "xpath": 3,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 20,
+            "tokens": 76,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "support": {
+            "sloc": 90,
+            "tokens": 673,
+            "functions": 8,
+            "decisions": 8,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": []
+    },
+    "S1": {
+      "files": 32,
+      "sloc": 1309,
+      "tokens": 11095,
+      "functions": 190,
+      "decisions": 41,
+      "locators": 75,
+      "labelCalls": 30,
+      "kinds": {
+        "xpath": 14,
+        "css": 7,
+        "testid": 54
+      },
+      "areas": {
+        "pages": {
+          "sloc": 578,
+          "tokens": 5692,
+          "functions": 105,
+          "decisions": 21,
+          "locators": 71,
+          "labelCalls": 30,
+          "kinds": {
+            "xpath": 11,
+            "css": 7,
+            "testid": 53
+          }
+        },
+        "tests": {
+          "sloc": 598,
+          "tokens": 4493,
+          "functions": 74,
+          "decisions": 7,
+          "locators": 4,
+          "labelCalls": 0,
+          "kinds": {
+            "xpath": 3,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 20,
+          "tokens": 78,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "support": {
+          "sloc": 113,
+          "tokens": 832,
+          "functions": 11,
+          "decisions": 13,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 32,
+        "sloc": 1309,
+        "tokens": 11095,
+        "functions": 190,
+        "decisions": 41,
+        "locators": 75,
+        "labelCalls": 30,
+        "kinds": {
+          "xpath": 14,
+          "css": 7,
+          "testid": 54
+        },
+        "areas": {
+          "pages": {
+            "sloc": 578,
+            "tokens": 5692,
+            "functions": 105,
+            "decisions": 21,
+            "locators": 71,
+            "labelCalls": 30,
+            "kinds": {
+              "xpath": 11,
+              "css": 7,
+              "testid": 53
+            }
+          },
+          "tests": {
+            "sloc": 598,
+            "tokens": 4493,
+            "functions": 74,
+            "decisions": 7,
+            "locators": 4,
+            "labelCalls": 0,
+            "kinds": {
+              "xpath": 3,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 20,
+            "tokens": 78,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "support": {
+            "sloc": 113,
+            "tokens": 832,
+            "functions": 11,
+            "decisions": 13,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": []
+    },
+    "S2": {
+      "files": 32,
+      "sloc": 1316,
+      "tokens": 11167,
+      "functions": 190,
+      "decisions": 43,
+      "locators": 75,
+      "labelCalls": 30,
+      "kinds": {
+        "xpath": 14,
+        "css": 7,
+        "testid": 54
+      },
+      "areas": {
+        "pages": {
+          "sloc": 578,
+          "tokens": 5692,
+          "functions": 105,
+          "decisions": 21,
+          "locators": 71,
+          "labelCalls": 30,
+          "kinds": {
+            "xpath": 11,
+            "css": 7,
+            "testid": 53
+          }
+        },
+        "tests": {
+          "sloc": 598,
+          "tokens": 4493,
+          "functions": 74,
+          "decisions": 7,
+          "locators": 4,
+          "labelCalls": 0,
+          "kinds": {
+            "xpath": 3,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 20,
+          "tokens": 78,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "support": {
+          "sloc": 120,
+          "tokens": 904,
+          "functions": 11,
+          "decisions": 15,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 32,
+        "sloc": 1316,
+        "tokens": 11167,
+        "functions": 190,
+        "decisions": 43,
+        "locators": 75,
+        "labelCalls": 30,
+        "kinds": {
+          "xpath": 14,
+          "css": 7,
+          "testid": 54
+        },
+        "areas": {
+          "pages": {
+            "sloc": 578,
+            "tokens": 5692,
+            "functions": 105,
+            "decisions": 21,
+            "locators": 71,
+            "labelCalls": 30,
+            "kinds": {
+              "xpath": 11,
+              "css": 7,
+              "testid": 53
+            }
+          },
+          "tests": {
+            "sloc": 598,
+            "tokens": 4493,
+            "functions": 74,
+            "decisions": 7,
+            "locators": 4,
+            "labelCalls": 0,
+            "kinds": {
+              "xpath": 3,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 20,
+            "tokens": 78,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "support": {
+            "sloc": 120,
+            "tokens": 904,
+            "functions": 11,
+            "decisions": 15,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": []
+    },
+    "S3": {
+      "files": 33,
+      "sloc": 1289,
+      "tokens": 10511,
+      "functions": 197,
+      "decisions": 46,
+      "locators": 75,
+      "labelCalls": 30,
+      "kinds": {
+        "xpath": 14,
+        "css": 7,
+        "testid": 54
+      },
+      "areas": {
+        "pages": {
+          "sloc": 514,
+          "tokens": 4805,
+          "functions": 97,
+          "decisions": 21,
+          "locators": 71,
+          "labelCalls": 30,
+          "kinds": {
+            "xpath": 11,
+            "css": 7,
+            "testid": 53
+          }
+        },
+        "tests": {
+          "sloc": 584,
+          "tokens": 4310,
+          "functions": 74,
+          "decisions": 7,
+          "locators": 4,
+          "labelCalls": 0,
+          "kinds": {
+            "xpath": 3,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 20,
+          "tokens": 78,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "support": {
+          "sloc": 171,
+          "tokens": 1318,
+          "functions": 26,
+          "decisions": 18,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 33,
+        "sloc": 1289,
+        "tokens": 10511,
+        "functions": 197,
+        "decisions": 46,
+        "locators": 75,
+        "labelCalls": 30,
+        "kinds": {
+          "xpath": 14,
+          "css": 7,
+          "testid": 54
+        },
+        "areas": {
+          "pages": {
+            "sloc": 514,
+            "tokens": 4805,
+            "functions": 97,
+            "decisions": 21,
+            "locators": 71,
+            "labelCalls": 30,
+            "kinds": {
+              "xpath": 11,
+              "css": 7,
+              "testid": 53
+            }
+          },
+          "tests": {
+            "sloc": 584,
+            "tokens": 4310,
+            "functions": 74,
+            "decisions": 7,
+            "locators": 4,
+            "labelCalls": 0,
+            "kinds": {
+              "xpath": 3,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 20,
+            "tokens": 78,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "support": {
+            "sloc": 171,
+            "tokens": 1318,
+            "functions": 26,
+            "decisions": 18,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": []
+    },
+    "P0": {
+      "files": 30,
+      "sloc": 1120,
+      "tokens": 8936,
+      "functions": 205,
+      "decisions": 35,
+      "locators": 92,
+      "labelCalls": 0,
+      "kinds": {
+        "testid": 41,
+        "user-facing": 50,
+        "css": 1
+      },
+      "areas": {
+        "support": {
+          "sloc": 115,
+          "tokens": 822,
+          "functions": 13,
+          "decisions": 1,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "pages": {
+          "sloc": 396,
+          "tokens": 3442,
+          "functions": 82,
+          "decisions": 26,
+          "locators": 78,
+          "labelCalls": 0,
+          "kinds": {
+            "testid": 40,
+            "user-facing": 37,
+            "css": 1
+          }
+        },
+        "tests": {
+          "sloc": 574,
+          "tokens": 4442,
+          "functions": 110,
+          "decisions": 8,
+          "locators": 14,
+          "labelCalls": 0,
+          "kinds": {
+            "user-facing": 13,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 35,
+          "tokens": 230,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 30,
+        "sloc": 1099,
+        "tokens": 8748,
+        "functions": 205,
+        "decisions": 35,
+        "locators": 92,
+        "labelCalls": 0,
+        "kinds": {
+          "testid": 41,
+          "user-facing": 50,
+          "css": 1
+        },
+        "areas": {
+          "support": {
+            "sloc": 94,
+            "tokens": 634,
+            "functions": 13,
+            "decisions": 1,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "pages": {
+            "sloc": 396,
+            "tokens": 3442,
+            "functions": 82,
+            "decisions": 26,
+            "locators": 78,
+            "labelCalls": 0,
+            "kinds": {
+              "testid": 40,
+              "user-facing": 37,
+              "css": 1
+            }
+          },
+          "tests": {
+            "sloc": 574,
+            "tokens": 4442,
+            "functions": 110,
+            "decisions": 8,
+            "locators": 14,
+            "labelCalls": 0,
+            "kinds": {
+              "user-facing": 13,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 35,
+            "tokens": 230,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": [
+        "utils/test-data.ts: enrollmentId",
+        "utils/test-data.ts: courseId.hist201",
+        "utils/test-data.ts: course.math301",
+        "utils/test-data.ts: allUsers",
+        "utils/test-data.ts: courseId.hist101"
+      ]
+    },
+    "P1": {
+      "files": 30,
+      "sloc": 1105,
+      "tokens": 8882,
+      "functions": 205,
+      "decisions": 35,
+      "locators": 92,
+      "labelCalls": 0,
+      "kinds": {
+        "testid": 41,
+        "user-facing": 50,
+        "css": 1
+      },
+      "areas": {
+        "support": {
+          "sloc": 128,
+          "tokens": 949,
+          "functions": 14,
+          "decisions": 2,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "pages": {
+          "sloc": 396,
+          "tokens": 3442,
+          "functions": 82,
+          "decisions": 26,
+          "locators": 78,
+          "labelCalls": 0,
+          "kinds": {
+            "testid": 40,
+            "user-facing": 37,
+            "css": 1
+          }
+        },
+        "tests": {
+          "sloc": 562,
+          "tokens": 4324,
+          "functions": 109,
+          "decisions": 7,
+          "locators": 14,
+          "labelCalls": 0,
+          "kinds": {
+            "user-facing": 13,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 19,
+          "tokens": 167,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 30,
+        "sloc": 1084,
+        "tokens": 8694,
+        "functions": 205,
+        "decisions": 35,
+        "locators": 92,
+        "labelCalls": 0,
+        "kinds": {
+          "testid": 41,
+          "user-facing": 50,
+          "css": 1
+        },
+        "areas": {
+          "support": {
+            "sloc": 107,
+            "tokens": 761,
+            "functions": 14,
+            "decisions": 2,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "pages": {
+            "sloc": 396,
+            "tokens": 3442,
+            "functions": 82,
+            "decisions": 26,
+            "locators": 78,
+            "labelCalls": 0,
+            "kinds": {
+              "testid": 40,
+              "user-facing": 37,
+              "css": 1
+            }
+          },
+          "tests": {
+            "sloc": 562,
+            "tokens": 4324,
+            "functions": 109,
+            "decisions": 7,
+            "locators": 14,
+            "labelCalls": 0,
+            "kinds": {
+              "user-facing": 13,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 19,
+            "tokens": 167,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": [
+        "utils/test-data.ts: enrollmentId",
+        "utils/test-data.ts: courseId.hist201",
+        "utils/test-data.ts: course.math301",
+        "utils/test-data.ts: allUsers",
+        "utils/test-data.ts: courseId.hist101"
+      ]
+    },
+    "P2": {
+      "files": 30,
+      "sloc": 1112,
+      "tokens": 8938,
+      "functions": 206,
+      "decisions": 35,
+      "locators": 92,
+      "labelCalls": 0,
+      "kinds": {
+        "testid": 41,
+        "user-facing": 50,
+        "css": 1
+      },
+      "areas": {
+        "support": {
+          "sloc": 135,
+          "tokens": 1005,
+          "functions": 15,
+          "decisions": 2,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "pages": {
+          "sloc": 396,
+          "tokens": 3442,
+          "functions": 82,
+          "decisions": 26,
+          "locators": 78,
+          "labelCalls": 0,
+          "kinds": {
+            "testid": 40,
+            "user-facing": 37,
+            "css": 1
+          }
+        },
+        "tests": {
+          "sloc": 562,
+          "tokens": 4324,
+          "functions": 109,
+          "decisions": 7,
+          "locators": 14,
+          "labelCalls": 0,
+          "kinds": {
+            "user-facing": 13,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 19,
+          "tokens": 167,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 30,
+        "sloc": 1091,
+        "tokens": 8750,
+        "functions": 206,
+        "decisions": 35,
+        "locators": 92,
+        "labelCalls": 0,
+        "kinds": {
+          "testid": 41,
+          "user-facing": 50,
+          "css": 1
+        },
+        "areas": {
+          "support": {
+            "sloc": 114,
+            "tokens": 817,
+            "functions": 15,
+            "decisions": 2,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "pages": {
+            "sloc": 396,
+            "tokens": 3442,
+            "functions": 82,
+            "decisions": 26,
+            "locators": 78,
+            "labelCalls": 0,
+            "kinds": {
+              "testid": 40,
+              "user-facing": 37,
+              "css": 1
+            }
+          },
+          "tests": {
+            "sloc": 562,
+            "tokens": 4324,
+            "functions": 109,
+            "decisions": 7,
+            "locators": 14,
+            "labelCalls": 0,
+            "kinds": {
+              "user-facing": 13,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 19,
+            "tokens": 167,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": [
+        "utils/test-data.ts: enrollmentId",
+        "utils/test-data.ts: courseId.hist201",
+        "utils/test-data.ts: course.math301",
+        "utils/test-data.ts: allUsers",
+        "utils/test-data.ts: courseId.hist101"
+      ]
+    },
+    "P3": {
+      "files": 31,
+      "sloc": 1157,
+      "tokens": 9280,
+      "functions": 212,
+      "decisions": 40,
+      "locators": 92,
+      "labelCalls": 0,
+      "kinds": {
+        "testid": 41,
+        "user-facing": 50,
+        "css": 1
+      },
+      "areas": {
+        "support": {
+          "sloc": 143,
+          "tokens": 1123,
+          "functions": 20,
+          "decisions": 6,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        },
+        "pages": {
+          "sloc": 405,
+          "tokens": 3485,
+          "functions": 82,
+          "decisions": 26,
+          "locators": 78,
+          "labelCalls": 0,
+          "kinds": {
+            "testid": 40,
+            "user-facing": 37,
+            "css": 1
+          }
+        },
+        "tests": {
+          "sloc": 574,
+          "tokens": 4442,
+          "functions": 110,
+          "decisions": 8,
+          "locators": 14,
+          "labelCalls": 0,
+          "kinds": {
+            "user-facing": 13,
+            "testid": 1
+          }
+        },
+        "config": {
+          "sloc": 35,
+          "tokens": 230,
+          "functions": 0,
+          "decisions": 0,
+          "locators": 0,
+          "labelCalls": 0,
+          "kinds": {}
+        }
+      },
+      "usedOnly": {
+        "files": 31,
+        "sloc": 1136,
+        "tokens": 9092,
+        "functions": 212,
+        "decisions": 40,
+        "locators": 92,
+        "labelCalls": 0,
+        "kinds": {
+          "testid": 41,
+          "user-facing": 50,
+          "css": 1
+        },
+        "areas": {
+          "support": {
+            "sloc": 122,
+            "tokens": 935,
+            "functions": 20,
+            "decisions": 6,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          },
+          "pages": {
+            "sloc": 405,
+            "tokens": 3485,
+            "functions": 82,
+            "decisions": 26,
+            "locators": 78,
+            "labelCalls": 0,
+            "kinds": {
+              "testid": 40,
+              "user-facing": 37,
+              "css": 1
+            }
+          },
+          "tests": {
+            "sloc": 574,
+            "tokens": 4442,
+            "functions": 110,
+            "decisions": 8,
+            "locators": 14,
+            "labelCalls": 0,
+            "kinds": {
+              "user-facing": 13,
+              "testid": 1
+            }
+          },
+          "config": {
+            "sloc": 35,
+            "tokens": 230,
+            "functions": 0,
+            "decisions": 0,
+            "locators": 0,
+            "labelCalls": 0,
+            "kinds": {}
+          }
+        }
+      },
+      "unused": [
+        "utils/test-data.ts: enrollmentId",
+        "utils/test-data.ts: courseId.hist201",
+        "utils/test-data.ts: course.math301",
+        "utils/test-data.ts: allUsers",
+        "utils/test-data.ts: courseId.hist101"
+      ]
+    }
+  },
+  "steps": [
+    {
+      "from": "S0",
+      "to": "S1",
+      "files": 2,
+      "added": 28,
+      "removed": 5,
+      "sloc": 23,
+      "tokens": 161,
+      "complexity": 8,
+      "locators": 0,
+      "savedSeconds": 28.079000000000008
+    },
+    {
+      "from": "S1",
+      "to": "S2",
+      "files": 1,
+      "added": 8,
+      "removed": 1,
+      "sloc": 7,
+      "tokens": 72,
+      "complexity": 2,
+      "locators": 0,
+      "savedSeconds": 5.831999999999997
+    },
+    {
+      "from": "S2",
+      "to": "S3",
+      "files": 17,
+      "added": 191,
+      "removed": 218,
+      "sloc": -27,
+      "tokens": -656,
+      "complexity": 10,
+      "locators": 0,
+      "savedSeconds": 0.4884999999999984
+    },
+    {
+      "from": "P2",
+      "to": "P1",
+      "files": 1,
+      "added": 0,
+      "removed": 7,
+      "sloc": -7,
+      "tokens": -56,
+      "complexity": -1,
+      "locators": 0,
+      "savedSeconds": 14.029499999999999
+    },
+    {
+      "from": "P1",
+      "to": "P0",
+      "files": 5,
+      "added": 37,
+      "removed": 22,
+      "sloc": 15,
+      "tokens": 54,
+      "complexity": 0,
+      "locators": 0,
+      "savedSeconds": 2.8205000000000027
+    },
+    {
+      "from": "P3",
+      "to": "P0",
+      "files": 11,
+      "added": 10,
+      "removed": 47,
+      "sloc": -37,
+      "tokens": -344,
+      "complexity": -12,
+      "locators": 0,
+      "savedSeconds": 0.4604999999999997
+    }
+  ]
+}

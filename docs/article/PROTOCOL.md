@@ -35,6 +35,27 @@ batch A and before its repeat:
 - **Drift check.** Medians per third of the blocks are reported for each
   variant. This is descriptive and does not change a verdict.
 
+**Amendment 2, 2026-12-25**, made after batch B: how RQ3 is measured. RQ3 is
+descriptive and has no threshold.
+
+- **What is counted.** The measured code selects variants with a switch and
+  contains timing code, which would charge every variant for all of them. So each
+  variant is rebuilt as a standalone suite (`benchmark/ablation/standalone`)
+  with only its own code: no switches, timing, Firefox support or specs outside the
+  42 tests. The rest comes unchanged from the measured commits. Each standalone suite
+  passes all 42 tests. These suites are counted, not timed.
+- **Metrics** (`benchmark/ablation/code-metrics.js`, TypeScript parser):
+  SLOC is lines with at least one token, so comments and blank lines do not
+  count. Cyclomatic complexity is summed over functions: functions plus decision
+  points (if, ?:, loops, case, catch, &&, ||, ??). Locators are calls that create
+  one (`By.*`, `getBy*`, `locator`), counted where they are written; calls to
+  Selenium's label helpers are listed separately, because one locator serves
+  them all.
+- **Cost of a step** is the lines added and removed between two standalone
+  suites, ignoring comments and blank lines.
+- **Unused code.** The Playwright suite also serves specs outside this study, so
+  sizes are also given without declarations that nothing uses.
+
 **Scope of this registration:** batches A and B, local machine: S0-S3, P0-P3
 (S3 and P3 in batch B only).
 S-initial, the headless shell, 4 workers, CI and the second application

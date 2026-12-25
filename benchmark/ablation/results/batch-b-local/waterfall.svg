@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" role="img" aria-label="Waterfall of suite time from S0 (60.6 s) to P0 (25.9 s)">
+<style>text{font-family:Arial,Helvetica,sans-serif}.name{font-size:13px;font-weight:600;fill:#191919}.note{font-size:12px;fill:#555}.grid{stroke:#e6e6e6}.axis{stroke:#999}.link{stroke:#999;stroke-dasharray:2 2}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="210" y="16" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="228.0" y="26.0" class="note">Suite design (still Selenium)</text>
+<rect x="420" y="16" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="438.0" y="26.0" class="note">Framework</text>
+<line x1="210.0" x2="210.0" y1="52" y2="316" class="axis"/>
+<text x="210.0" y="334.0" class="note" text-anchor="middle">0</text>
+<line x1="271.4" x2="271.4" y1="52" y2="316" class="grid"/>
+<text x="271.4" y="334.0" class="note" text-anchor="middle">10</text>
+<line x1="332.9" x2="332.9" y1="52" y2="316" class="grid"/>
+<text x="332.9" y="334.0" class="note" text-anchor="middle">20</text>
+<line x1="394.3" x2="394.3" y1="52" y2="316" class="grid"/>
+<text x="394.3" y="334.0" class="note" text-anchor="middle">30</text>
+<line x1="455.7" x2="455.7" y1="52" y2="316" class="grid"/>
+<text x="455.7" y="334.0" class="note" text-anchor="middle">40</text>
+<line x1="517.1" x2="517.1" y1="52" y2="316" class="grid"/>
+<text x="517.1" y="334.0" class="note" text-anchor="middle">50</text>
+<line x1="578.6" x2="578.6" y1="52" y2="316" class="grid"/>
+<text x="578.6" y="334.0" class="note" text-anchor="middle">60</text>
+<line x1="640.0" x2="640.0" y1="52" y2="316" class="grid"/>
+<text x="640.0" y="334.0" class="note" text-anchor="middle">70</text>
+<text x="425.0" y="354.0" class="note" text-anchor="middle">Suite time, median of 30 runs (s)</text>
+<text x="198.0" y="72.0" class="name" text-anchor="end">S0</text>
+<text x="198.0" y="87.0" class="note" text-anchor="end">Selenium, basic design</text>
+<rect x="210.0" y="63.0" width="372.5" height="22" rx="3.0" fill="#8a8a8a"/>
+<line x1="582.5" x2="582.5" y1="85.0" y2="107.0" class="link"/>
+<text x="590.5" y="78.0" class="name">60.6 s</text>
+<text x="198.0" y="116.0" class="name" text-anchor="end">S0 → S1</text>
+<text x="198.0" y="131.0" class="note" text-anchor="end">one browser per spec file</text>
+<rect x="410.0" y="107.0" width="172.5" height="22" rx="3.0" fill="#257de0"/>
+<line x1="410.0" x2="410.0" y1="129.0" y2="151.0" class="link"/>
+<text x="590.5" y="122.0" class="name">−28.1 s (80.9 %)</text>
+<text x="198.0" y="160.0" class="name" text-anchor="end">S1 → S2</text>
+<text x="198.0" y="175.0" class="note" text-anchor="end">login once per role</text>
+<rect x="374.1" y="151.0" width="35.8" height="22" rx="3.0" fill="#257de0"/>
+<line x1="374.1" x2="374.1" y1="173.0" y2="195.0" class="link"/>
+<text x="418.0" y="166.0" class="name">−5.8 s (16.8 %)</text>
+<text x="198.0" y="204.0" class="name" text-anchor="end">S2 → S3</text>
+<text x="198.0" y="219.0" class="note" text-anchor="end">better explicit waits</text>
+<rect x="371.1" y="195.0" width="3.0" height="22" rx="1.5" fill="#257de0"/>
+<line x1="371.1" x2="371.1" y1="217.0" y2="239.0" class="link"/>
+<text x="382.1" y="210.0" class="name">−0.5 s (1.4 %)</text>
+<text x="198.0" y="248.0" class="name" text-anchor="end">S3 → P0</text>
+<text x="198.0" y="263.0" class="note" text-anchor="end">switch to Playwright</text>
+<rect x="369.3" y="239.0" width="1.9" height="22" rx="0.9" fill="#f47230"/>
+<line x1="369.3" x2="369.3" y1="261.0" y2="283.0" class="link"/>
+<text x="379.1" y="254.0" class="name">−0.3 s (0.9 %)</text>
+<text x="198.0" y="292.0" class="name" text-anchor="end">P0</text>
+<text x="198.0" y="307.0" class="note" text-anchor="end">Playwright, optimized design</text>
+<rect x="210.0" y="283.0" width="159.3" height="22" rx="3.0" fill="#8a8a8a"/>
+<text x="377.3" y="298.0" class="name">25.9 s</text>
+</svg>
