@@ -26,7 +26,7 @@ if (!runs.length) throw new Error(`No runs under ${from}`);
 
 const all = Object.values(environments);
 const same = (key) => all.every((e) => JSON.stringify(e[key]) === JSON.stringify(all[0][key]));
-const mustMatch = ['playwrightCommit', 'seleniumCommit', 's3Commit', 'appImage', 'playwright', 'seleniumWebdriver', 'mocha', 'chromedriverVersion', 'node', 'seed', 'variants'];
+const mustMatch = ['playwrightCommit', 'seleniumCommit', 's3Commit', 'appImage', 'playwright', 'seleniumWebdriver', 'mocha', 'browserVersion', 'chromedriverVersion', 'node', 'seed', 'variants'];
 const different = mustMatch.filter((key) => !same(key));
 if (different.length) throw new Error(`Blocks cannot be joined, they differ in: ${different.join(', ')}`);
 

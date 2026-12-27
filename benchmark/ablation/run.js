@@ -71,12 +71,18 @@ function shuffled(items, next) {
 /** Resolves the chromedriver matching Playwright's Chromium, once, before any run. */
 function resolveDriver(browser) {
   const { binaryPaths } = require(path.join(SELENIUM_DIR, 'node_modules/selenium-webdriver/common/seleniumManager'));
-  return binaryPaths(['--browser', 'chrome', '--browser-path', browser, '--output', 'json']).driverPath;
+  // GitHub's machines have a chromedriver for another version on the PATH.
+  return binaryPaths(['--browser', 'chrome', '--browser-path', browser, '--skip-driver-in-path', '--output', 'json']).driverPath;
 }
 
 function environment() {
   const browser = chromium.executablePath();
   const chromedriver = resolveDriver(browser);
+  const chromedriverVersion = execFileSync(chromedriver, ['--version'], { encoding: 'utf-8' }).trim();
+  const { browserVersion } = JSON.parse(fs.readFileSync(path.join(PLAYWRIGHT_DIR, 'node_modules/playwright-core/browsers.json'), 'utf-8'))
+    .browsers.find((b) => b.name === 'chromium');
+  const build = browserVersion.split('.').slice(0, 3).join('.');
+  if (!chromedriverVersion.includes(` ${build}.`)) throw new Error(`Chromium ${browserVersion} does not match ${chromedriverVersion}`);
   return {
     playwrightCommit: git(PLAYWRIGHT_DIR, 'rev-parse', 'HEAD'),
     seleniumCommit: git(SELENIUM_DIR, 'rev-parse', 'HEAD'),
@@ -90,7 +96,8 @@ function environment() {
     mocha: version(SELENIUM_DIR, 'mocha'),
     browser,
     chromedriver,
-    chromedriverVersion: execFileSync(chromedriver, ['--version'], { encoding: 'utf-8' }).trim(),
+    browserVersion,
+    chromedriverVersion,
     node: process.version,
     os: `${os.type()} ${os.release()}`,
     cpu: os.cpus()[0].model.trim(),

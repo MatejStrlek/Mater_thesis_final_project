@@ -81,6 +81,9 @@ CI run: batch C, the CI part of RQ4.
   each repeat is reported.
 - **Pilot.** One block (tag `ci-pilot-*`) checks the workflow first and is not part
   of the data.
+  In `ci-pilot-1` every Selenium test failed: Selenium Manager chose the machine's
+  own ChromeDriver 159 for Chromium 151. The runner now ignores installed drivers
+  and stops if browser and driver versions differ. The suites did not change.
 
 **Scope of this registration:** batches A and B on the local machine and batch C
 on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
