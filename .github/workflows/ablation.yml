@@ -1,0 +1,97 @@
+name: Ablation study
+# Batch C of docs/article/PROTOCOL.md. Tag ci-pilot-* runs one block, ci-batch-*
+# all 30. Each block is a job on its own machine that runs every variant once.
+on:
+  push:
+    tags: [ 'ci-pilot-*', 'ci-batch-*' ]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      blocks: ${{ steps.blocks.outputs.list }}
+    steps:
+    - id: blocks
+      run: |
+        case "$GITHUB_REF_NAME" in ci-batch-*) n=30 ;; *) n=1 ;; esac
+        echo "list=[$(seq -s, 1 $n)]" >> "$GITHUB_OUTPUT"
+
+  block:
+    needs: plan
+    name: block ${{ matrix.block }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        block: ${{ fromJSON(needs.plan.outputs.blocks) }}
+    env:
+      APP_IMAGE: ghcr.io/matejstrlek/uni_course_management@sha256:1b06d6b8e9a9064f7e6fada2de9894ffbf539de6683190c6cf631ccbb28ca701
+    defaults:
+      run:
+        working-directory: playwright
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        path: playwright
+    - uses: actions/checkout@v4
+      with:
+        repository: MatejStrlek/Selenium_master_thesis_project
+        ref: study-v1
+        path: Selenium-masters-thesis-code
+    - uses: actions/checkout@v4
+      with:
+        repository: MatejStrlek/Selenium_master_thesis_project
+        ref: study-v2-s3
+        path: Selenium-masters-thesis-code-s3
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.18.0
+    - name: Install dependencies
+      run: |
+        npm ci
+        npm ci --prefix ../Selenium-masters-thesis-code
+        ln -s ../Selenium-masters-thesis-code/node_modules ../Selenium-masters-thesis-code-s3/node_modules
+        npx playwright install --with-deps chromium
+    - name: Start the application
+      run: |
+        docker run -d --name ucm-bench -p 8082:8081 \
+          -e MAIL_USERNAME=ci-test@example.com \
+          -e MAIL_PASSWORD=ci-test-password \
+          -e JWT_SECRET=CiTestSecretKeyThatIsAtLeast256BitsLongForHS256AlgorithmOk \
+          "$APP_IMAGE"
+    # Fills disk caches on the fresh machine, so the first variant does not pay for them.
+    - name: Warm-up runs (not part of the data)
+      run: node benchmark/ablation/run.js --out ../warmup --blocks 1 --variants S3,P2
+    - name: Run block ${{ matrix.block }}
+      run: node benchmark/ablation/run.js --out ../results --blocks 30 --only-block ${{ matrix.block }}
+    - uses: actions/upload-artifact@v4
+      if: ${{ !cancelled() }}
+      with:
+        name: block-${{ matrix.block }}
+        path: |
+          results
+          warmup
+        overwrite: true
+
+  merge:
+    needs: block
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/download-artifact@v4
+      with:
+        pattern: block-*
+        path: blocks
+    - run: |
+        node benchmark/ablation/merge.js blocks merged
+        node benchmark/ablation/analyze.js merged
+        cat merged/summary.md >> "$GITHUB_STEP_SUMMARY"
+    - uses: actions/upload-artifact@v4
+      if: ${{ !cancelled() }}
+      with:
+        name: ablation-results
+        path: merged
+        overwrite: true

@@ -56,9 +56,35 @@ descriptive and has no threshold.
 - **Unused code.** The Playwright suite also serves specs outside this study, so
   sizes are also given without declarations that nothing uses.
 
-**Scope of this registration:** batches A and B, local machine: S0-S3, P0-P3
-(S3 and P3 in batch B only).
-S-initial, the headless shell, 4 workers, CI and the second application
+**Amendment 3, 2026-12-27** (tag `protocol-v3`), made after batch B and before any
+CI run: batch C, the CI part of RQ4.
+
+- **What runs.** The same 8 variants and commits of the suites on GitHub Actions
+  `ubuntu-latest` (`.github/workflows/ablation.yml`), 30 blocks, seed 1. Each block
+  is a job on its own fresh machine and runs every variant once, one after the
+  other, so each comparison has both sides on every machine. The jobs run in
+  parallel, each with its own application container.
+- **Same as locally:** pinned application image, browser and driver versions,
+  Node version, retries, timeouts, one worker, container restart before every run.
+- **Different from locally:** Linux, fewer cores, machines whose CPU model may
+  vary (recorded per block), no other containers, and two warm-up runs (S3, P2)
+  per machine that are discarded, because a fresh machine has cold disk caches.
+- **Analysis.** The same comparisons, tests and thresholds, reported separately
+  from batch B and never pooled with it. RQ4 is answered yes for a hypothesis if
+  its verdict is the same as in batch B. Reductions within each block are added as
+  a description, because machines differ. The drift check says little here,
+  since blocks run in parallel.
+- **CPU and memory** come from a cgroup instead of a Windows job object. Memory is
+  anonymous memory, so its absolute values are not compared with batch B.
+- **Repeats.** A test failure never stops a job and stays in the data. A job that
+  dies for another reason (machine lost, download failed) is repeated whole, and
+  each repeat is reported.
+- **Pilot.** One block (tag `ci-pilot-*`) checks the workflow first and is not part
+  of the data.
+
+**Scope of this registration:** batches A and B on the local machine and batch C
+on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
+S-initial, the headless shell, 4 workers and the second application
 are later batches. Each is added here before it runs, and each repeats the
 batch A variants it is compared with.
 

@@ -3,11 +3,12 @@
  * Ablation study runner (docs/article/PROTOCOL.md).
  *
  *   node benchmark/ablation/run.js --out <dir> [--blocks 30] [--variants S0,S1,...]
- *                                  [--seed 1] [--allow-dirty]
+ *                                  [--seed 1] [--only-block N] [--allow-dirty]
  *
  * Each block runs every variant once in seeded random order, with the app
  * container restarted before every run. One record per run is appended to
  * <dir>/runs.jsonl; rerunning the same command resumes after the last one.
+ * --only-block runs one block of the same seeded order (CI: one block per machine).
  * --allow-dirty is for pilots only: main-study runs need committed code.
  */
 const { spawn, execFileSync } = require('child_process');
@@ -35,6 +36,7 @@ const { values: args } = parseArgs({
     blocks: { type: 'string', default: '30' },
     variants: { type: 'string', default: 'S0,S1,S2,S3,P0,P1,P2,P3' },
     seed: { type: 'string', default: '1' },
+    'only-block': { type: 'string' },
     'allow-dirty': { type: 'boolean', default: false },
   },
 });
@@ -92,7 +94,9 @@ function environment() {
     node: process.version,
     os: `${os.type()} ${os.release()}`,
     cpu: os.cpus()[0].model.trim(),
+    cores: os.cpus().length,
     memoryGb: Math.round(os.totalmem() / 2 ** 30),
+    runnerImage: process.env.ImageVersion && `${process.env.ImageOS} ${process.env.ImageVersion}`,
     variants,
     seed: Number(args.seed),
   };
@@ -223,6 +227,7 @@ async function main() {
   const next = random(env.seed);
   for (let block = 1; block <= Number(args.blocks); block++) {
     const order = shuffled(variants, next);
+    if (args['only-block'] && Number(args['only-block']) !== block) continue;
     for (const [i, variant] of order.entries()) {
       if (done.has(`${block}/${variant}`)) continue;
       const r = await runOnce(variant, block, i + 1, env, sampler);

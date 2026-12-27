@@ -8,11 +8,10 @@ const path = require('path');
 const readline = require('readline');
 
 async function startSampler() {
-  const child = spawn(
-    'powershell.exe',
-    ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(__dirname, 'resource-sampler.ps1')],
-    { stdio: ['pipe', 'pipe', 'inherit'], windowsHide: true },
-  );
+  const [file, ...args] = process.platform === 'win32'
+    ? ['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(__dirname, 'resource-sampler.ps1')]
+    : ['sudo', 'bash', path.join(__dirname, 'resource-sampler.sh')];
+  const child = spawn(file, args, { stdio: ['pipe', 'pipe', 'inherit'], windowsHide: true });
   const lines = readline.createInterface({ input: child.stdout })[Symbol.asyncIterator]();
   const reply = async () => {
     const { value, done } = await lines.next();

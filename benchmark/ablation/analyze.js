@@ -81,6 +81,17 @@ if (has(...WATERFALL)) {
   table(['Step', 'Saved (s)', 'Share of gap'], WATERFALL.slice(1).map((v, i) => [`${WATERFALL[i]} → ${v}`, s(m[i] - m[i + 1]), pct((m[i] - m[i + 1]) / gap)]));
 }
 
+// Descriptive only: compares runs of one block, which on CI share a machine.
+const COMPLETE = [...new Set(runs.map((r) => r.block))].filter((b) => Object.keys(by).every((v) => by[v].some((r) => r.block === b)));
+const inBlock = (v, b) => by[v].find((r) => r.block === b).wallMs;
+if (COMPLETE.length && PAIRS.length) {
+  out.push('## Reduction within each block');
+  table(['Comparison', 'Median', 'Lowest', 'Highest', 'Blocks where the second is faster'], [...PAIRS, ...WAITING].map(([a, b]) => {
+    const reductions = COMPLETE.map((block) => 1 - inBlock(b, block) / inBlock(a, block));
+    return [`${a} → ${b}`, pct(median(reductions)), pct(Math.min(...reductions)), pct(Math.max(...reductions)), `${reductions.filter((x) => x > 0).length}/${COMPLETE.length}`];
+  }));
+}
+
 // Descriptive only: a shift during the study shows here, not in the pooled medians.
 const blocks = Math.max(...runs.map((r) => r.block));
 if (blocks >= 3) {
