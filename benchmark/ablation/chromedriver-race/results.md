@@ -66,4 +66,7 @@ ChromeDriver 151.0.7922.138 (41fa82442390a4d4456c78f2d69a832d5720cb27-refs/branc
 }
 ```
 
+The script was then only reformatted. A check run of the final version (4 CPUs, 45 s)
+gave 1 wrong error in 588 reloads with the dialog and none in 329 without it.
+
 An earlier, simpler page (no redirect, no dialog, 60 rows) gave no wrong error in 1,518 reloads.

@@ -3,12 +3,14 @@
  * Ablation study runner (docs/article/PROTOCOL.md).
  *
  *   node benchmark/ablation/run.js --out <dir> [--blocks 30] [--variants S0,S1,...]
- *                                  [--seed 1] [--only-block N] [--allow-dirty]
+ *                                  [--seed 1] [--only-block N] [--run-timeout 1200] [--allow-dirty]
  *
  * Each block runs every variant once in seeded random order, with the app
  * container restarted before every run. One record per run is appended to
  * <dir>/runs.jsonl; rerunning the same command resumes after the last one.
  * --only-block runs one block of the same seeded order (CI: one block per machine).
+ * A run still going after --run-timeout seconds is ended and recorded with
+ * timedOut: true and the tests it did not report as not passed.
  * --allow-dirty is for pilots only: main-study runs need committed code.
  */
 const { spawn, execFileSync } = require('child_process');
@@ -21,13 +23,11 @@ process.env.BASE_URL ||= 'http://localhost:8082';
 process.env.BENCH_CONTAINER ||= 'ucm-bench';
 const { restartContainer, waitReady, CONTAINER, BASE_URL } = require('../lib/container');
 const { RELATIVE_SPECS } = require('../lib/comparable-specs');
+const { random } = require('../lib/random');
 const { startSampler } = require('../lib/resources');
+const { PLAYWRIGHT_DIR, SELENIUM_DIR, S3_DIR } = require('../lib/suites');
 const { chromium } = require('@playwright/test');
 
-const PLAYWRIGHT_DIR = path.resolve(__dirname, '..', '..');
-const SELENIUM_DIR = path.resolve(PLAYWRIGHT_DIR, '..', 'Selenium-masters-thesis-code');
-// Worktree of the Selenium repo, branch article-s3: S2 with a shared wait helper.
-const S3_DIR = `${SELENIUM_DIR}-s3`;
 const EXPECTED_TESTS = 42;
 
 const { values: args } = parseArgs({
@@ -37,6 +37,7 @@ const { values: args } = parseArgs({
     variants: { type: 'string', default: 'S0,S1,S2,S3,P0,P1,P2,P3' },
     seed: { type: 'string', default: '1' },
     'only-block': { type: 'string' },
+    'run-timeout': { type: 'string', default: '1200' },
     'allow-dirty': { type: 'boolean', default: false },
   },
 });
@@ -48,16 +49,6 @@ const variants = args.variants.split(',');
 const git = (dir, ...a) => execFileSync('git', ['-C', dir, ...a], { encoding: 'utf-8' }).trim();
 const version = (dir, pkg) =>
   JSON.parse(fs.readFileSync(path.join(dir, 'node_modules', pkg, 'package.json'), 'utf-8')).version;
-
-/** Mulberry32: small seeded generator, so the run order is reproducible. */
-function random(seed) {
-  return () => {
-    seed = (seed + 0x6d2b79f5) | 0;
-    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
 
 function shuffled(items, next) {
   const a = [...items];
@@ -165,9 +156,15 @@ async function measure(argv, options, sampler) {
   let stderr = '';
   child.stdout.setEncoding('utf-8').on('data', (d) => (stdout += d));
   child.stderr.setEncoding('utf-8').on('data', (d) => (stderr += d));
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    sampler.kill();
+  }, Number(args['run-timeout']) * 1000);
   const exitCode = await new Promise((resolve, reject) => child.on('error', reject).on('close', resolve));
+  clearTimeout(timer);
   const wallMs = Math.round(performance.now() - t);
-  return { wallMs, exitCode, stdout, stderr, resources: await sampler.stop() };
+  return { wallMs, exitCode, timedOut, stdout, stderr, resources: await sampler.stop() };
 }
 
 async function runOnce(variant, block, order, env, sampler) {
@@ -181,7 +178,7 @@ async function runOnce(variant, block, order, env, sampler) {
   for (const f of Object.values(files)) fs.rmSync(f, { force: true }); // leftovers of an interrupted run
   const { cwd, argv, env: extra } = command(variant, files.report);
   const startedAt = new Date().toISOString();
-  const { wallMs, exitCode, stdout, stderr, resources } = await measure(argv, {
+  const { wallMs, exitCode, timedOut, stdout, stderr, resources } = await measure(argv, {
     cwd,
     env: {
       ...process.env, ...extra, CI: 'true', HEADLESS: 'true', BASE_URL, VARIANT: variant,
@@ -204,7 +201,7 @@ async function runOnce(variant, block, order, env, sampler) {
   // Everything outside the tests: runner startup, compilation, final shutdown.
   phases.runner = wallMs - phases.session - phases.login - phases.close - phases.body;
 
-  return { variant, block, order, startedAt, wallMs, exitCode, passed, notPassed: EXPECTED_TESTS - passed, failures, phases, resources };
+  return { variant, block, order, startedAt, wallMs, exitCode, timedOut, passed, notPassed: EXPECTED_TESTS - passed, failures, phases, resources };
 }
 
 async function main() {

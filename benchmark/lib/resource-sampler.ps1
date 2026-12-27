@@ -1,6 +1,7 @@
 # Long-lived helper of benchmark/lib/resources.js (Windows only). Reads commands
 # from stdin: "start <pid>" puts that process and everything it starts into a job
-# object and samples it every 500 ms; "stop" answers with one JSON line.
+# object and samples it every 500 ms; "kill" ends them all; "stop" answers with
+# one JSON line.
 Add-Type -ReferencedAssemblies System.Core @'
 using System;
 using System.Collections.Generic;
@@ -14,6 +15,7 @@ public static class Sampler {
   [DllImport("kernel32.dll", SetLastError = true)] static extern bool AssignProcessToJobObject(IntPtr job, IntPtr process);
   [DllImport("kernel32.dll", SetLastError = true)] static extern bool QueryInformationJobObject(IntPtr job, int infoClass, IntPtr info, int length, IntPtr returned);
   [DllImport("kernel32.dll", SetLastError = true)] static extern IntPtr OpenProcess(uint access, bool inherit, int pid);
+  [DllImport("kernel32.dll")] static extern bool TerminateJobObject(IntPtr job, uint exitCode);
   [DllImport("kernel32.dll")] static extern bool CloseHandle(IntPtr handle);
   [DllImport("psapi.dll")] static extern bool GetProcessMemoryInfo(IntPtr process, ref Memory counters, uint size);
 
@@ -82,6 +84,8 @@ public static class Sampler {
           }
         });
         thread.Start();
+      } else if (line == "kill") {
+        TerminateJobObject(job, 1);
       } else if (line == "stop") {
         double seconds = clock.Elapsed.TotalSeconds;
         Volatile.Write(ref running, false);

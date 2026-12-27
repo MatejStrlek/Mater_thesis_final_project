@@ -26,7 +26,7 @@ assert.equal(cliffsDelta(high, low), 1);
 assert.equal(cliffsDelta(low, low), 0);
 near(cliffsDelta([1, 2], [2, 3]), -0.75, 1e-12);
 
-// 10/15 vs 0/15 (the thesis H2 data): 2 * C(15,10) / C(30,10)
+// 10/15 vs 0/15: 2 * C(15,10) / C(30,10)
 near(fisher(10, 15, 0, 15), (2 * 3003) / 30045015, 1e-10);
 near(fisher(3, 4, 1, 4), 34 / 70, 1e-10); // the lady tasting tea
 assert.equal(fisher(0, 30, 0, 30), 1);

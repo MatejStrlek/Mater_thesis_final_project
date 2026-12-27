@@ -7,6 +7,8 @@ const { spawn } = require('child_process');
 const path = require('path');
 const readline = require('readline');
 
+const REPLY_TIMEOUT_MS = 30_000;
+
 async function startSampler() {
   const [file, ...args] = process.platform === 'win32'
     ? ['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', path.join(__dirname, 'resource-sampler.ps1')]
@@ -14,7 +16,11 @@ async function startSampler() {
   const child = spawn(file, args, { stdio: ['pipe', 'pipe', 'inherit'], windowsHide: true });
   const lines = readline.createInterface({ input: child.stdout })[Symbol.asyncIterator]();
   const reply = async () => {
-    const { value, done } = await lines.next();
+    let timer;
+    const timeout = new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error('The resource sampler does not answer')), REPLY_TIMEOUT_MS);
+    });
+    const { value, done } = await Promise.race([lines.next(), timeout]).finally(() => clearTimeout(timer));
     if (done) throw new Error('The resource sampler stopped');
     return value;
   };
@@ -22,6 +28,8 @@ async function startSampler() {
 
   return {
     start: (pid) => child.stdin.write(`start ${pid}\n`),
+    /** Ends the whole process tree; stop() still has to be called. */
+    kill: () => child.stdin.write('kill\n'),
     async stop() {
       child.stdin.write('stop\n');
       const result = JSON.parse(await reply());

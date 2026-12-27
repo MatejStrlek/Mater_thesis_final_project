@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Linux counterpart of resource-sampler.ps1, same commands and output. Needs root
 # (cgroup v2): "start <pid>" moves that process into a cgroup of its own, which
-# everything it starts inherits. Memory is the cgroup's anonymous memory.
+# everything it starts inherits; "kill" ends them all. Memory is the cgroup's
+# anonymous memory.
 set -euo pipefail
 export LC_ALL=C
 
@@ -41,6 +42,9 @@ while true; do
       cpu_us; first_cpu=$REPLY cpu=$REPLY
       begin=${EPOCHREALTIME/./} at=$begin
       sum=0 peak=0 samples=0 peak_cores=0 running=true
+      ;;
+    kill)
+      echo 1 >"$GROUP/cgroup.kill"
       ;;
     stop)
       running=false

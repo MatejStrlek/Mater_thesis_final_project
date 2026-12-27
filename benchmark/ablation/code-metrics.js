@@ -12,7 +12,9 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { spawnSync } = require('child_process');
-const { VARIANTS, build, SELENIUM_DIR } = require('./standalone/build');
+const { VARIANTS, build } = require('./standalone/build');
+const { median } = require('../lib/stats');
+const { SELENIUM_DIR } = require('../lib/suites');
 const ts = require(path.join(SELENIUM_DIR, 'node_modules/typescript'));
 
 const OUT = path.resolve(process.argv[2] ?? path.join(__dirname, 'results/batch-b-local'));
@@ -169,8 +171,8 @@ function diff(from, to) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'variant-diff-'));
   const strip = (name, text) => {
     const source = parse(name, text);
-    const comments = text.split('\n');
-    return codeLines(source).map((i) => comments[i].trimEnd()).join('\n') + '\n';
+    const lines = text.split('\n');
+    return codeLines(source).map((i) => lines[i].trimEnd()).join('\n') + '\n';
   };
   for (const [side, files] of [['a', from], ['b', to]]) {
     for (const [name, text] of Object.entries(files)) {
@@ -183,11 +185,6 @@ function diff(from, to) {
   const rows = stdout.trim().split('\n').filter(Boolean).map((l) => l.split('\t').map(Number));
   return { files: rows.length, added: rows.reduce((s, r) => s + r[0], 0), removed: rows.reduce((s, r) => s + r[1], 0) };
 }
-
-const median = (values) => {
-  const v = [...values].sort((a, b) => a - b);
-  return (v[(v.length - 1) >> 1] + v[v.length >> 1]) / 2;
-};
 
 const files = Object.fromEntries(VARIANTS.map((v) => [v, build(v)]));
 const runs = fs.readFileSync(path.join(OUT, 'runs.jsonl'), 'utf-8').trim().split('\n').map((l) => JSON.parse(l));

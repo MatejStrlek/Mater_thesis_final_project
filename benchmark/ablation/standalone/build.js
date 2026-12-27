@@ -15,9 +15,8 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
 const { RELATIVE_SPECS } = require('../../lib/comparable-specs');
+const { PLAYWRIGHT_DIR, SELENIUM_DIR } = require('../../lib/suites');
 
-const PLAYWRIGHT_DIR = path.resolve(__dirname, '..', '..', '..');
-const SELENIUM_DIR = path.resolve(PLAYWRIGHT_DIR, '..', 'Selenium-masters-thesis-code');
 const OUT = path.join(PLAYWRIGHT_DIR, '.standalone');
 const VARIANTS = ['S0', 'S1', 'S2', 'S3', 'P0', 'P1', 'P2', 'P3'];
 const SPECS = RELATIVE_SPECS.map((s) => `tests/${s}`);
@@ -113,7 +112,7 @@ function run(variant, dir) {
   return { ok: status === 0 && passed === 42 && failed === 0, passed, failed, stdout };
 }
 
-module.exports = { VARIANTS, build, SELENIUM_DIR };
+module.exports = { VARIANTS, build };
 
 if (require.main === module) {
   const { restartContainer, waitReady } = require('../../lib/container');

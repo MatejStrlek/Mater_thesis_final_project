@@ -3,7 +3,9 @@
 **Status: registered 2026-12-25**, git tag `protocol-v1` in this repo;
 `study-v1` marks the measured code in both repos. No main-study run was made
 before these tags. The thresholds were drafted (commit 28cae91) before the
-six-variant pilot described below and were not changed after it.
+six-variant pilot described below and were not changed after it. Each tag
+`protocol-v1` to `protocol-v4` holds the text as it was at that point; later
+edits for wording do not change what was registered.
 
 **Amendment 1, 2026-12-25** (tag `protocol-v2`), made after seeing the results of
 batch A and before its repeat:
@@ -80,13 +82,14 @@ CI run: batch C, the CI part of RQ4.
   dies for another reason (machine lost, download failed) is repeated whole, and
   each repeat is reported.
 - **Pilot.** One block (tag `ci-pilot-*`) checks the workflow first and is not part
-  of the data.
-  In `ci-pilot-1` every Selenium test failed: Selenium Manager chose the machine's
-  own ChromeDriver 159 for Chromium 151. The runner now ignores installed drivers
-  and stops if browser and driver versions differ. The suites did not change.
-  In `ci-pilot-2` all 8 variants passed 42/42; its S3 warm-up run failed in one
-  hook (ChromeDriver "unknown error" while a page was being replaced). The suites stay
-  as they are, and warm-up results are kept in `warmup.jsonl`, outside the analysis.
+  of the data. Two were needed (tag `protocol-v4`):
+  - `ci-pilot-1`: every Selenium test failed, because Selenium Manager chose the
+    machine's own ChromeDriver 159 for Chromium 151. The runner now ignores
+    installed drivers and stops if browser and driver versions differ. The suites
+    did not change.
+  - `ci-pilot-2`: all 8 variants passed 42/42. Its S3 warm-up run failed in one hook
+    (ChromeDriver "unknown error" while a page was being replaced). The suites stay
+    as they are, and warm-up results are kept in `warmup.jsonl`, outside the analysis.
 
 **Batch C as run, 2026-12-27** (tag `ci-batch-1`, `results/batch-c-ci`): 240 runs,
 30 blocks. Block 28 is a repeat. In its first attempt the first run, S3, had not
@@ -95,11 +98,23 @@ by hand and the block repeated whole, before any batch C result had been seen. T
 cancelled attempt left no files, so whether the suite, the browser or the resource
 sampler froze is not known. S3 is in no H2 pair. The other 29 blocks ran once.
 
+Added after seeing the results, so not registered:
+
+- **Direction of H1.** H1 is "not supported" in both batches, which the rule above
+  counts as the same answer, but the direction differs: Playwright is faster in all
+  three pairs in batch B and slower in two of them (S1/P1, S2/P0) in batch C. The
+  article reports the direction beside the verdict.
+- **Cause of the failures.** All 13 Selenium runs with a failure stopped on the same
+  ChromeDriver error. `benchmark/ablation/chromedriver-race` reproduces it without
+  the suite.
+- **Time limit for later batches.** A run still going after 20 minutes is ended and
+  recorded as failed (`timedOut`), so a frozen run stays in the data.
+
 **Scope of this registration:** batches A and B on the local machine and batch C
 on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
 S-initial, the headless shell, 4 workers and the second application
 are later batches. Each is added here before it runs, and each repeats the
-batch A variants it is compared with.
+variants it is compared with.
 
 ## Research questions
 
@@ -111,7 +126,9 @@ batch A variants it is compared with.
 
 ## Findings from the audit (pilot data, 2026-12-25)
 
-These come before the main study and must be disclosed as pilot results.
+These come before the main study and must be disclosed as pilot results. "Earlier
+comparison" is an older one of the same two suites, run on 2026-09-08, whose
+faults led to this study.
 
 1. **Login race in the initial Selenium suite.** 32 of 42 tests clicked "Login"
    and navigated away without waiting for the login to finish, which can cancel
@@ -122,20 +139,21 @@ These come before the main study and must be disclosed as pilot results.
    - Rerun with retries off: 17 of 42 failed, all among those 32.
    - Same run with only the wait added (one line per spec file, 9 files):
      0 of 42 failed. One run each, eight parallel groups.
-2. **The 9.7x figure does not reproduce once the race is fixed.** Sequential,
-   container restarted, two rounds: Selenium 47.2 s and 50.7 s; Playwright
-   33.6 s and 30.3 s. About 1.5x. n=2, so indicative only.
+2. **The earlier comparison's 9.7x speed difference does not reproduce once the
+   race is fixed.** Sequential, container restarted, two rounds: Selenium 47.2 s
+   and 50.7 s; Playwright 33.6 s and 30.3 s. About 1.5x. n=2, so indicative only.
 3. **Different browsers were compared.** Selenium drives installed Google
    Chrome, which auto-updates (159 at audit time); Playwright drives its own
    pinned headless shell (build 1234, Chromium 151).
-4. **When was H2 measured?** H2 reuses the H1 runs of 2026-09-08. Their logs
-   show 20 s timeouts, so they ran with the raised timeout, but the change was
-   committed only on 2026-09-09. The measured code was therefore uncommitted.
-   Six-variant pilot (one block, machine not idle): S0 60.6 s, S1 32.9 s,
-   S2 27.7 s, P2 48.1 s, P1 30.9 s, P0 25.9 s; all 42/42. It hints that H1 may
-   miss its threshold in two pairs. Pilot runs are not part of the main data.
+4. **The earlier comparison measured uncommitted code.** Its logs show 20 s
+   timeouts, but that change was committed only a day after the runs. This study's
+   runner refuses to start on uncommitted code.
 5. **No fixed waits.** `waitForTimeout` does not occur in either measured suite.
-   Nothing to remove. (It exists only in lab-course exercises.)
+   Nothing to remove.
+
+**Six-variant pilot** (one block, machine not idle): S0 60.6 s, S1 32.9 s, S2 27.7 s,
+P2 48.1 s, P1 30.9 s, P0 25.9 s; all 42/42. It hints that H1 may miss its threshold
+in two pairs. Pilot runs are not part of the main data.
 
 ## Variants
 

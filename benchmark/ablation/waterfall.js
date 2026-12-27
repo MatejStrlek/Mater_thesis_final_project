@@ -8,14 +8,12 @@
 
 const fs = require('fs');
 const path = require('path');
+const { median } = require('../lib/stats');
 
 const OUT = path.resolve(process.argv[2] ?? path.join(__dirname, 'results/batch-b-local'));
 const runs = fs.readFileSync(path.join(OUT, 'runs.jsonl'), 'utf-8').trim().split('\n').map((l) => JSON.parse(l));
-const median = (variant) => {
-  const v = runs.filter((r) => r.variant === variant).map((r) => r.wallMs / 1000).sort((a, b) => a - b);
-  return (v[(v.length - 1) >> 1] + v[v.length >> 1]) / 2;
-};
-const [s0, s1, s2, s3, p0] = ['S0', 'S1', 'S2', 'S3', 'P0'].map(median);
+const [s0, s1, s2, s3, p0] = ['S0', 'S1', 'S2', 'S3', 'P0'].map((variant) =>
+  median(runs.filter((r) => r.variant === variant).map((r) => r.wallMs / 1000)));
 
 const TOTAL = '#8a8a8a';
 const DESIGN = '#257de0';

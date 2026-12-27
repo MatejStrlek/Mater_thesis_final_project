@@ -1,4 +1,5 @@
 /** Statistics used by the ablation study (docs/article/PROTOCOL.md, "Analysis"). */
+const { random } = require('./random');
 
 const sum = (a) => a.reduce((x, y) => x + y, 0);
 
@@ -10,20 +11,14 @@ function median(values) {
 
 /** Percentile bootstrap 95 % CI of the median, seeded so reports are reproducible. */
 function medianCI(values, resamples = 10000, seed = 1) {
-  let state = seed;
-  const next = () => {
-    state = (state + 0x6d2b79f5) | 0;
-    let t = Math.imul(state ^ (state >>> 15), 1 | state);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
+  const next = random(seed);
   const medians = Array.from({ length: resamples }, () =>
     median(values.map(() => values[Math.floor(next() * values.length)])),
   ).sort((x, y) => x - y);
   return [medians[Math.floor(0.025 * resamples)], medians[Math.ceil(0.975 * resamples) - 1]];
 }
 
-/** Two-sided normal tail probability (Abramowitz & Stegun 7.1.26 is too coarse; series/continued fraction). */
+/** Two-sided normal tail probability: power series below 3, continued fraction above. */
 function twoSidedP(z) {
   const x = Math.abs(z);
   if (x < 3) {
