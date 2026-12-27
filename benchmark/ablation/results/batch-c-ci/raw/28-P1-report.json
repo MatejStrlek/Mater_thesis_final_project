@@ -1,0 +1,2216 @@
+{
+  "config": {
+    "argv": [
+      "/opt/hostedtoolcache/node/24.18.0/x64/bin/node",
+      "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/node_modules/@playwright/test/cli.js",
+      "test",
+      "-c",
+      "playwright.bench.config.ts",
+      "tests/public/login.spec.ts",
+      "tests/admin/courses.spec.ts",
+      "tests/admin/schedule.spec.ts",
+      "tests/admin/users.spec.ts",
+      "tests/admin/content.spec.ts",
+      "tests/professor/courses.spec.ts",
+      "tests/professor/grading.spec.ts",
+      "tests/professor/content.spec.ts",
+      "tests/student/courses.spec.ts",
+      "tests/student/permissions.spec.ts",
+      "tests/shared/localization.spec.ts",
+      "tests/shared/student-content.spec.ts"
+    ],
+    "configFile": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/playwright.bench.config.ts",
+    "rootDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+        "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+        "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+      },
+      "gitCommit": {
+        "shortHash": "c8cdd33",
+        "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+        "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+        "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+        "author": {
+          "name": "Matej",
+          "email": "redacted",
+          "time": 1798374843000
+        },
+        "committer": {
+          "name": "Matej",
+          "email": "redacted",
+          "time": 1798374843000
+        },
+        "branch": "HEAD"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+            "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+          },
+          "gitCommit": {
+            "shortHash": "c8cdd33",
+            "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+            "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+            "author": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "committer": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "branch": "HEAD"
+          },
+          "actualWorkers": 1
+        },
+        "id": "public",
+        "name": "public",
+        "testDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "public/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+            "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+          },
+          "gitCommit": {
+            "shortHash": "c8cdd33",
+            "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+            "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+            "author": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "committer": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "branch": "HEAD"
+          },
+          "actualWorkers": 1
+        },
+        "id": "admin",
+        "name": "admin",
+        "testDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "admin/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+            "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+          },
+          "gitCommit": {
+            "shortHash": "c8cdd33",
+            "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+            "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+            "author": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "committer": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "branch": "HEAD"
+          },
+          "actualWorkers": 1
+        },
+        "id": "professor",
+        "name": "professor",
+        "testDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "professor/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+            "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+          },
+          "gitCommit": {
+            "shortHash": "c8cdd33",
+            "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+            "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+            "author": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "committer": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "branch": "HEAD"
+          },
+          "actualWorkers": 1
+        },
+        "id": "student",
+        "name": "student",
+        "testDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "student/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/commit/c8cdd335a42cf432007c937d890904661f40115e",
+            "commitHash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "buildHref": "https://github.com/MatejStrlek/Mater_thesis_final_project/actions/runs/52109231969"
+          },
+          "gitCommit": {
+            "shortHash": "c8cdd33",
+            "hash": "c8cdd335a42cf432007c937d890904661f40115e",
+            "subject": "Keep CI warm-up results; note pilot outcomes in protocol",
+            "body": "Keep CI warm-up results; note pilot outcomes in protocol\n",
+            "author": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "committer": {
+              "name": "Matej",
+              "email": "redacted",
+              "time": 1798374843000
+            },
+            "branch": "HEAD"
+          },
+          "actualWorkers": 1
+        },
+        "id": "shared",
+        "name": "shared",
+        "testDir": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/playwright/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "shared/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.62.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "public/login.spec.ts",
+      "file": "public/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login page",
+          "file": "public/login.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "shows username, password, and submit button",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "public",
+                  "projectName": "public",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 270,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:01.108Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4b122a9635c900fa3329-eecfd4cad0daec858288",
+              "file": "public/login.spec.ts",
+              "line": 4,
+              "column": 7
+            },
+            {
+              "title": "shows an error on invalid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "public",
+                  "projectName": "public",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 619,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:01.553Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4b122a9635c900fa3329-e36ac9cf81d0ea9aa9fd",
+              "file": "public/login.spec.ts",
+              "line": 11,
+              "column": 7
+            },
+            {
+              "title": "redirects an unauthenticated visit to a protected route to /login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "public",
+                  "projectName": "public",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 301,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:02.195Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4b122a9635c900fa3329-d925da240b7ec58bc95f",
+              "file": "public/login.spec.ts",
+              "line": 17,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "admin/content.spec.ts",
+      "file": "admin/content.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin course content management",
+          "file": "admin/content.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates a new content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1234,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill out and submit the new-content form",
+                          "duration": 503
+                        },
+                        {
+                          "title": "Verify it appears in the content list",
+                          "duration": 86
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:02.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "257a74986dadc5418b5d-a3d3c90f2ba079cf5be1",
+              "file": "admin/content.spec.ts",
+              "line": 15,
+              "column": 7
+            },
+            {
+              "title": "edits an existing content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1132,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Create a content item to edit",
+                          "duration": 300
+                        },
+                        {
+                          "title": "Edit its title",
+                          "duration": 271
+                        },
+                        {
+                          "title": "Verify the new title is reflected in the list",
+                          "duration": 68
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:04.275Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "257a74986dadc5418b5d-5465479a02dd3bad5257",
+              "file": "admin/content.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "deletes a content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 847,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:05.422Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "257a74986dadc5418b5d-b69e3bbe953ef4d438ec",
+              "file": "admin/content.spec.ts",
+              "line": 53,
+              "column": 7
+            },
+            {
+              "title": "toggles publish status on a content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 955,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:06.301Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "257a74986dadc5418b5d-b6abd2196b25aef1e8bc",
+              "file": "admin/content.spec.ts",
+              "line": 63,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "admin/courses.spec.ts",
+      "file": "admin/courses.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin course management",
+          "file": "admin/courses.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "lists seeded courses",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 462,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:07.294Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "20e5b2605f2c723fd141-4e5e753a4373cad15696",
+              "file": "admin/courses.spec.ts",
+              "line": 22,
+              "column": 7
+            },
+            {
+              "title": "creates a new course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 898,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill out and submit the new-course form",
+                          "duration": 232
+                        },
+                        {
+                          "title": "Verify it appears in the course list",
+                          "duration": 63
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:07.766Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "20e5b2605f2c723fd141-96a57e2fba15f976d587",
+              "file": "admin/courses.spec.ts",
+              "line": 26,
+              "column": 7
+            },
+            {
+              "title": "edits an existing course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1129,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Create a course to edit",
+                          "duration": 212
+                        },
+                        {
+                          "title": "Edit its name",
+                          "duration": 283
+                        },
+                        {
+                          "title": "Verify the new name is reflected in the list",
+                          "duration": 40
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:08.681Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "20e5b2605f2c723fd141-9009068e553c82dd806f",
+              "file": "admin/courses.spec.ts",
+              "line": 41,
+              "column": 7
+            },
+            {
+              "title": "deletes a course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 818,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:09.834Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "20e5b2605f2c723fd141-3c86e0c17a6297baeefe",
+              "file": "admin/courses.spec.ts",
+              "line": 61,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "admin/schedule.spec.ts",
+      "file": "admin/schedule.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin schedule management",
+          "file": "admin/schedule.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates a new schedule entry",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 857,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill out and submit the new-entry form",
+                          "duration": 213
+                        },
+                        {
+                          "title": "Verify it appears in the schedule list",
+                          "duration": 33
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:10.666Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f50f0683f089ee5bac58-e615f062f184db3a3bf6",
+              "file": "admin/schedule.spec.ts",
+              "line": 21,
+              "column": 7
+            },
+            {
+              "title": "edits an existing schedule entry",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1067,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Create an entry to edit",
+                          "duration": 191
+                        },
+                        {
+                          "title": "Edit its room",
+                          "duration": 248
+                        },
+                        {
+                          "title": "Verify the new room is reflected in the list",
+                          "duration": 30
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:11.555Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f50f0683f089ee5bac58-82ba836804149a30fb1c",
+              "file": "admin/schedule.spec.ts",
+              "line": 38,
+              "column": 7
+            },
+            {
+              "title": "deletes a schedule entry",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 733,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:12.632Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f50f0683f089ee5bac58-00bd259c6a56d99dd320",
+              "file": "admin/schedule.spec.ts",
+              "line": 61,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "admin/users.spec.ts",
+      "file": "admin/users.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Admin user management",
+          "file": "admin/users.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates a new user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 834,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill out and submit the registration form",
+                          "duration": 279
+                        },
+                        {
+                          "title": "Verify it appears in the user list",
+                          "duration": 23
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:13.379Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a1b3712b214f85e87482-1bf2d2573b84bd3461ef",
+              "file": "admin/users.spec.ts",
+              "line": 20,
+              "column": 7
+            },
+            {
+              "title": "edits an existing user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1036,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Create a user to edit",
+                          "duration": 275
+                        },
+                        {
+                          "title": "Edit their last name",
+                          "duration": 200
+                        },
+                        {
+                          "title": "Verify the new name is reflected in the list",
+                          "duration": 56
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:14.234Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a1b3712b214f85e87482-906837c1f59ebe122751",
+              "file": "admin/users.spec.ts",
+              "line": 37,
+              "column": 7
+            },
+            {
+              "title": "deletes a user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 838,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:15.280Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a1b3712b214f85e87482-b8c91ab85b42fca467fc",
+              "file": "admin/users.spec.ts",
+              "line": 60,
+              "column": 7
+            },
+            {
+              "title": "filters the user list by role",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "admin",
+                  "projectName": "admin",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 528,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Filter to professors only",
+                          "duration": 72
+                        },
+                        {
+                          "title": "Filter to students only",
+                          "duration": 51
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:16.128Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a1b3712b214f85e87482-848e543cf61dccb52206",
+              "file": "admin/users.spec.ts",
+              "line": 73,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "professor/content.spec.ts",
+      "file": "professor/content.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Professor course content management",
+          "file": "professor/content.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "creates a new content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1793,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Fill out and submit the new-content form",
+                          "duration": 319
+                        },
+                        {
+                          "title": "Verify it appears in the content list",
+                          "duration": 62
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:17.010Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d33ba789a6c5964480d9-a592f80d8ee9f53d8e76",
+              "file": "professor/content.spec.ts",
+              "line": 15,
+              "column": 7
+            },
+            {
+              "title": "edits an existing content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1944,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Create a content item to edit",
+                          "duration": 280
+                        },
+                        {
+                          "title": "Edit its title",
+                          "duration": 216
+                        },
+                        {
+                          "title": "Verify the new title is reflected in the list",
+                          "duration": 63
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:18.972Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d33ba789a6c5964480d9-9bbfe9afe3a2cdaba352",
+              "file": "professor/content.spec.ts",
+              "line": 31,
+              "column": 7
+            },
+            {
+              "title": "deletes a content item via the confirm modal",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1681,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:20.929Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d33ba789a6c5964480d9-ce9c5ddf206fa7dc4b36",
+              "file": "professor/content.spec.ts",
+              "line": 53,
+              "column": 7
+            },
+            {
+              "title": "toggles publish status on a content item",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1835,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:22.619Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d33ba789a6c5964480d9-64face0ebec8761450bb",
+              "file": "professor/content.spec.ts",
+              "line": 63,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "professor/courses.spec.ts",
+      "file": "professor/courses.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Professor course list",
+          "file": "professor/courses.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "shows only courses the professor teaches",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 460,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:24.465Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d1181d75877110cef9ac-92e59222069c19dd7222",
+              "file": "professor/courses.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "redirects with an unauthorized error when accessing another professor's roster",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 441,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:24.937Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d1181d75877110cef9ac-118ed9bf7b835468f31b",
+              "file": "professor/courses.spec.ts",
+              "line": 11,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "professor/grading.spec.ts",
+      "file": "professor/grading.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Professor grading — pre-seeded grade",
+          "file": "professor/grading.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "shows a pre-seeded grade for a still-active enrollment",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 529,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:25.391Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cc55341d0f4a62295a23-f73f3a340c310fa51ae9",
+              "file": "professor/grading.spec.ts",
+              "line": 17,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Professor grading",
+          "file": "professor/grading.spec.ts",
+          "line": 22,
+          "column": 6,
+          "specs": [
+            {
+              "title": "grading a student completes their enrollment and removes them from the active roster",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 622,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Grade the first available student",
+                          "duration": 103
+                        },
+                        {
+                          "title": "Verify they no longer appear in the active roster",
+                          "duration": 30
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:25.930Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cc55341d0f4a62295a23-061bfe08367a3c6dd4d1",
+              "file": "professor/grading.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "exports the course roster as a CSV download",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "professor",
+                  "projectName": "professor",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 613,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:26.563Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cc55341d0f4a62295a23-8c4d3965dfb50bcb752a",
+              "file": "professor/grading.spec.ts",
+              "line": 40,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "student/courses.spec.ts",
+      "file": "student/courses.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Student course enrollment",
+          "file": "student/courses.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "can enroll in an available course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "student",
+                  "projectName": "student",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 766,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Enroll in the course from the available-courses list",
+                          "duration": 212
+                        },
+                        {
+                          "title": "Verify it now appears in My Enrollments",
+                          "duration": 72
+                        },
+                        {
+                          "title": "Clean up: drop the course",
+                          "duration": 87
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:27.582Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c258cdc01dd3fe5fe844-12bd83e5356437988931",
+              "file": "student/courses.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "can drop an enrolled course",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "student",
+                  "projectName": "student",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 643,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-27T13:21:28.529Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c258cdc01dd3fe5fe844-1000cee516310edb75f6",
+              "file": "student/courses.spec.ts",
+              "line": 22,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "student/permissions.spec.ts",
+      "file": "student/permissions.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "student is blocked from the admin dashboard (/admin/dashboard)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 407,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:29.186Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-84d250ba0babcbff31a6",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        },
+        {
+          "title": "student is blocked from the admin course list (/admin/courses)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 384,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:29.602Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-0cc646453cd22bc09a25",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        },
+        {
+          "title": "student is blocked from the admin user management (/admin/users)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 372,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:29.996Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-703d961bbfdc617a596f",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        },
+        {
+          "title": "student is blocked from the admin schedule (/admin/schedule)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 436,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:30.381Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-8cfa788f5eef43da7f6f",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        },
+        {
+          "title": "student is blocked from the professor course list (/professor/courses)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 438,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:30.834Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-1a6bfafb0e3922008ec4",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        },
+        {
+          "title": "student is blocked from the professor schedule (/professor/schedule)",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "student",
+              "projectName": "student",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 388,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-27T13:21:31.286Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "01c885f7abaa7715afe1-7f42a32b86f0bffec951",
+          "file": "student/permissions.spec.ts",
+          "line": 21,
+          "column": 7
+        }
+      ]
+    },
+    {
+      "title": "shared/localization.spec.ts",
+      "file": "shared/localization.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Language switching — admin",
+          "file": "shared/localization.spec.ts",
+          "line": 28,
+          "column": 8,
+          "specs": [
+            {
+              "title": "admin sees the dashboard translated in all 3 supported languages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 290
+                        },
+                        {
+                          "title": "Defaults to English",
+                          "duration": 78
+                        },
+                        {
+                          "title": "Switches to Croatian",
+                          "duration": 116
+                        },
+                        {
+                          "title": "Switches to German",
+                          "duration": 108
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:32.057Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-5a7f89db8e0cf2f79c80",
+              "file": "shared/localization.spec.ts",
+              "line": 29,
+              "column": 9
+            }
+          ]
+        },
+        {
+          "title": "Language switching — professor",
+          "file": "shared/localization.spec.ts",
+          "line": 28,
+          "column": 8,
+          "specs": [
+            {
+              "title": "professor sees the dashboard translated in all 3 supported languages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 665,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 268
+                        },
+                        {
+                          "title": "Defaults to English",
+                          "duration": 122
+                        },
+                        {
+                          "title": "Switches to Croatian",
+                          "duration": 111
+                        },
+                        {
+                          "title": "Switches to German",
+                          "duration": 103
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:32.908Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-61bcfa03911b3d6b8d42",
+              "file": "shared/localization.spec.ts",
+              "line": 29,
+              "column": 9
+            }
+          ]
+        },
+        {
+          "title": "Language switching — student",
+          "file": "shared/localization.spec.ts",
+          "line": 28,
+          "column": 8,
+          "specs": [
+            {
+              "title": "student sees the dashboard translated in all 3 supported languages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 592,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 241
+                        },
+                        {
+                          "title": "Defaults to English",
+                          "duration": 72
+                        },
+                        {
+                          "title": "Switches to Croatian",
+                          "duration": 118
+                        },
+                        {
+                          "title": "Switches to German",
+                          "duration": 97
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:33.598Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-e7b1a07757306d9d0903",
+              "file": "shared/localization.spec.ts",
+              "line": 29,
+              "column": 9
+            }
+          ]
+        },
+        {
+          "title": "Language persistence",
+          "file": "shared/localization.spec.ts",
+          "line": 58,
+          "column": 6,
+          "specs": [
+            {
+              "title": "locale persists across navigation without a ?lang= param",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 555,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 251
+                        },
+                        {
+                          "title": "Switch to Croatian on the dashboard",
+                          "duration": 190
+                        },
+                        {
+                          "title": "Navigate to a different page with no ?lang= param",
+                          "duration": 28
+                        },
+                        {
+                          "title": "Confirm it is still rendered in Croatian",
+                          "duration": 20
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:34.203Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-569f77ced4647d729d51",
+              "file": "shared/localization.spec.ts",
+              "line": 59,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Content-bearing page localization",
+          "file": "shared/localization.spec.ts",
+          "line": 93,
+          "column": 6,
+          "specs": [
+            {
+              "title": "admin sees the course list page translated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 657,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 242
+                        },
+                        {
+                          "title": "Switches to Croatian",
+                          "duration": 141
+                        },
+                        {
+                          "title": "Switches to German",
+                          "duration": 135
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:34.770Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-5e2a891099e79adb7c65",
+              "file": "shared/localization.spec.ts",
+              "line": 94,
+              "column": 7
+            },
+            {
+              "title": "student sees the course materials page translated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 703,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Log in with a session no other test shares",
+                          "duration": 277
+                        },
+                        {
+                          "title": "Switches to Croatian",
+                          "duration": 136
+                        },
+                        {
+                          "title": "Switches to German",
+                          "duration": 111
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:35.439Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "3185f82f9e2341aaa09f-3517d367243a5bb27374",
+              "file": "shared/localization.spec.ts",
+              "line": 116,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "shared/student-content.spec.ts",
+      "file": "shared/student-content.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Student course content viewing",
+          "file": "shared/student-content.spec.ts",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "admin publishes content, then a student can view it",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "shared",
+                  "projectName": "shared",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1458,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Admin creates and publishes a content item",
+                          "duration": 724
+                        },
+                        {
+                          "title": "Student sees the published content in the list",
+                          "duration": 244
+                        },
+                        {
+                          "title": "Student opens the content item and sees its body",
+                          "duration": 136
+                        },
+                        {
+                          "title": "Admin deletes the content item",
+                          "duration": 290
+                        }
+                      ],
+                      "startTime": "2026-12-27T13:21:36.173Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f23c3bf200b82e77a428-064c3588a34e84e21465",
+              "file": "shared/student-content.spec.ts",
+              "line": 23,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-27T13:21:00.784Z",
+    "duration": 36938.549000000006,
+    "expected": 42,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

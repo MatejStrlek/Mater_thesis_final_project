@@ -88,6 +88,13 @@ CI run: batch C, the CI part of RQ4.
   hook (ChromeDriver "unknown error" while a page was being replaced). The suites stay
   as they are, and warm-up results are kept in `warmup.jsonl`, outside the analysis.
 
+**Batch C as run, 2026-12-27** (tag `ci-batch-1`, `results/batch-c-ci`): 240 runs,
+30 blocks. Block 28 is a repeat. In its first attempt the first run, S3, had not
+finished after 40 minutes, against about 30 seconds normally. The job was cancelled
+by hand and the block repeated whole, before any batch C result had been seen. The
+cancelled attempt left no files, so whether the suite, the browser or the resource
+sampler froze is not known. S3 is in no H2 pair. The other 29 blocks ran once.
+
 **Scope of this registration:** batches A and B on the local machine and batch C
 on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
 S-initial, the headless shell, 4 workers and the second application

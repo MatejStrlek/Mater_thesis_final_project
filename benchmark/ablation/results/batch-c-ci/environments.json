@@ -1,0 +1,152 @@
+{
+  "1": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "memoryGb": 16
+  },
+  "2": {
+    "os": "Linux 7.0.0-1021-aws",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "memoryGb": 15
+  },
+  "3": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "4": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "5": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryGb": 16
+  },
+  "6": {
+    "os": "Linux 7.0.0-1021-aws",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "memoryGb": 15
+  },
+  "7": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "8": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "9": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryGb": 16
+  },
+  "10": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "11": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "12": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "13": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "14": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryGb": 16
+  },
+  "15": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "16": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryGb": 16
+  },
+  "17": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "18": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "19": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "20": {
+    "os": "Linux 7.0.0-1021-aws",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
+    "memoryGb": 15
+  },
+  "21": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "22": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGb": 16
+  },
+  "23": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "24": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "25": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "26": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  },
+  "27": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "memoryGb": 16
+  },
+  "28": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "29": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "memoryGb": 16
+  },
+  "30": {
+    "os": "Linux 7.0.0-1024-azure",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "memoryGb": 16
+  }
+}

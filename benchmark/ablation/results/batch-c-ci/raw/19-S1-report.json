@@ -1,0 +1,770 @@
+{
+  "stats": {
+    "suites": 14,
+    "tests": 41,
+    "passes": 41,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-12-27T12:41:17.748Z",
+    "end": "2026-12-27T12:41:57.414Z",
+    "duration": 39666
+  },
+  "tests": [
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Admin course content management creates a new content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 785,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Admin course content management edits an existing content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 716,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item",
+      "fullTitle": "Admin course content management deletes a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 458,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Admin course content management toggles publish status on a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 594,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "lists seeded courses",
+      "fullTitle": "Admin course management lists seeded courses",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 24,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "creates a new course",
+      "fullTitle": "Admin course management creates a new course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 469,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing course",
+      "fullTitle": "Admin course management edits an existing course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 954,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new schedule entry",
+      "fullTitle": "Admin schedule management creates a new schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 473,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing schedule entry",
+      "fullTitle": "Admin schedule management edits an existing schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 603,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a schedule entry",
+      "fullTitle": "Admin schedule management deletes a schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 453,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new user",
+      "fullTitle": "Admin user management creates a new user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 653,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing user",
+      "fullTitle": "Admin user management edits an existing user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 924,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a user",
+      "fullTitle": "Admin user management deletes a user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 717,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "filters the user list by role",
+      "fullTitle": "Admin user management filters the user list by role",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 196,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Professor course content management creates a new content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 485,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Professor course content management edits an existing content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 594,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item via the confirm modal",
+      "fullTitle": "Professor course content management deletes a content item via the confirm modal",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 621,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Professor course content management toggles publish status on a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 474,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows only courses the professor teaches",
+      "fullTitle": "Professor course list shows only courses the professor teaches",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/courses.spec.ts",
+      "duration": 19,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "redirects with an unauthorized error when accessing another professor's roster",
+      "fullTitle": "Professor course list redirects with an unauthorized error when accessing another professor's roster",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/courses.spec.ts",
+      "duration": 59,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "shows a pre-seeded grade for a still-active enrollment",
+      "fullTitle": "Professor grading shows a pre-seeded grade for a still-active enrollment",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 220,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "grading a student completes their enrollment and removes them from the active roster",
+      "fullTitle": "Professor grading grading a student completes their enrollment and removes them from the active roster",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 253,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "exports the course roster as a CSV download",
+      "fullTitle": "Professor grading exports the course roster as a CSV download",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 402,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows username, password, and submit fields",
+      "fullTitle": "Login page shows username, password, and submit fields",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 55,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "shows an error on invalid credentials",
+      "fullTitle": "Login page shows an error on invalid credentials",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 472,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "redirects an unauthenticated visit to a protected route to /login",
+      "fullTitle": "Login page redirects an unauthenticated visit to a protected route to /login",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 40,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "admin sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching admin sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 1209,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 542,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "sivanovic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching sivanovic sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 536,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "locale persists across navigation without a ?lang= param",
+      "fullTitle": "Language persistence locale persists across navigation without a ?lang= param",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 591,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin sees the course list page translated",
+      "fullTitle": "Content-bearing page localization admin sees the course list page translated",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 593,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student sees the course materials page translated",
+      "fullTitle": "Content-bearing page localization student sees the course materials page translated",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 539,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin publishes content, then a student can view it",
+      "fullTitle": "Student course content viewing admin publishes content, then a student can view it",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/student-content.spec.ts",
+      "duration": 1851,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can enroll in an available course",
+      "fullTitle": "Student course enrollment can enroll in an available course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/courses.spec.ts",
+      "duration": 316,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can drop an enrolled course",
+      "fullTitle": "Student course enrollment can drop an enrolled course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/courses.spec.ts",
+      "duration": 228,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin dashboard (/admin/dashboard)",
+      "fullTitle": "Student permissions student is blocked from the admin dashboard (/admin/dashboard)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 1012,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin course list (/admin/courses)",
+      "fullTitle": "Student permissions student is blocked from the admin course list (/admin/courses)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 385,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin user management (/admin/users)",
+      "fullTitle": "Student permissions student is blocked from the admin user management (/admin/users)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 358,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin schedule (/admin/schedule)",
+      "fullTitle": "Student permissions student is blocked from the admin schedule (/admin/schedule)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 357,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor course list (/professor/courses)",
+      "fullTitle": "Student permissions student is blocked from the professor course list (/professor/courses)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 292,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor schedule (/professor/schedule)",
+      "fullTitle": "Student permissions student is blocked from the professor schedule (/professor/schedule)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 362,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    }
+  ],
+  "pending": [],
+  "failures": [
+    {
+      "title": "\"after each\" hook for \"edits an existing course\"",
+      "fullTitle": "Admin course management \"after each\" hook for \"edits an existing course\"",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 177,
+      "currentRetry": 0,
+      "err": {
+        "stack": "WebDriverError: unknown error: unhandled inspector error: {\"code\":-32000,\"message\":\"Node with given id does not belong to the document\"}\n  (Session info: chrome=151.0.7922.34)\n    at Object.throwDecodedError (node_modules/selenium-webdriver/lib/error.js:523:15)\n    at parseHttpResponse (node_modules/selenium-webdriver/lib/http.js:527:13)\n    at Executor.execute (node_modules/selenium-webdriver/lib/http.js:459:28)\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async Driver.execute (node_modules/selenium-webdriver/lib/webdriver.js:755:17)",
+        "message": "unknown error: unhandled inspector error: {\"code\":-32000,\"message\":\"Node with given id does not belong to the document\"}\n  (Session info: chrome=151.0.7922.34)",
+        "name": "WebDriverError",
+        "remoteStacktrace": "#0 0x5618b303b36a <unknown>\n#1 0x5618b29aef49 <unknown>\n#2 0x5618b2995cfc <unknown>\n#3 0x5618b2994175 <unknown>\n#4 0x5618b2994b7f <unknown>\n#5 0x5618b29c18e9 <unknown>\n#6 0x5618b29c40d5 <unknown>\n#7 0x5618b29c2ab1 <unknown>\n#8 0x5618b29b6b41 <unknown>\n#9 0x5618b29b4d02 <unknown>\n#10 0x5618b29b89bb <unknown>\n#11 0x5618b29b8a63 <unknown>\n#12 0x5618b2a00569 <unknown>\n#13 0x5618b29f9587 <unknown>\n#14 0x5618b2a4d0c3 <unknown>\n#15 0x5618b29f7c92 <unknown>\n#16 0x5618b29f8b11 <unknown>\n#17 0x5618b30008d0 <unknown>\n#18 0x5618b2ffef3a <unknown>\n#19 0x5618b2fe99b5 <unknown>\n#20 0x5618b2fffc0a <unknown>\n#21 0x5618b2fd1740 <unknown>\n#22 0x5618b30269a8 <unknown>\n#23 0x5618b3026b45 <unknown>\n#24 0x5618b3039f1e <unknown>\n#25 0x7f3bed4abf2b <unknown>\n#26 0x7f3bed53f65c <unknown>\n"
+      }
+    }
+  ],
+  "passes": [
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Admin course content management creates a new content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 785,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Admin course content management edits an existing content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 716,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item",
+      "fullTitle": "Admin course content management deletes a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 458,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Admin course content management toggles publish status on a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/content.spec.ts",
+      "duration": 594,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "lists seeded courses",
+      "fullTitle": "Admin course management lists seeded courses",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 24,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "creates a new course",
+      "fullTitle": "Admin course management creates a new course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 469,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing course",
+      "fullTitle": "Admin course management edits an existing course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/courses.spec.ts",
+      "duration": 954,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new schedule entry",
+      "fullTitle": "Admin schedule management creates a new schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 473,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing schedule entry",
+      "fullTitle": "Admin schedule management edits an existing schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 603,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a schedule entry",
+      "fullTitle": "Admin schedule management deletes a schedule entry",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/schedule.spec.ts",
+      "duration": 453,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new user",
+      "fullTitle": "Admin user management creates a new user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 653,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing user",
+      "fullTitle": "Admin user management edits an existing user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 924,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a user",
+      "fullTitle": "Admin user management deletes a user",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 717,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "filters the user list by role",
+      "fullTitle": "Admin user management filters the user list by role",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/admin/users.spec.ts",
+      "duration": 196,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "creates a new content item",
+      "fullTitle": "Professor course content management creates a new content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 485,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "edits an existing content item",
+      "fullTitle": "Professor course content management edits an existing content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 594,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "deletes a content item via the confirm modal",
+      "fullTitle": "Professor course content management deletes a content item via the confirm modal",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 621,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "toggles publish status on a content item",
+      "fullTitle": "Professor course content management toggles publish status on a content item",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/content.spec.ts",
+      "duration": 474,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows only courses the professor teaches",
+      "fullTitle": "Professor course list shows only courses the professor teaches",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/courses.spec.ts",
+      "duration": 19,
+      "currentRetry": 0,
+      "speed": "fast",
+      "err": {}
+    },
+    {
+      "title": "redirects with an unauthorized error when accessing another professor's roster",
+      "fullTitle": "Professor course list redirects with an unauthorized error when accessing another professor's roster",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/courses.spec.ts",
+      "duration": 59,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "shows a pre-seeded grade for a still-active enrollment",
+      "fullTitle": "Professor grading shows a pre-seeded grade for a still-active enrollment",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 220,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "grading a student completes their enrollment and removes them from the active roster",
+      "fullTitle": "Professor grading grading a student completes their enrollment and removes them from the active roster",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 253,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "exports the course roster as a CSV download",
+      "fullTitle": "Professor grading exports the course roster as a CSV download",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/professor/grading.spec.ts",
+      "duration": 402,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "shows username, password, and submit fields",
+      "fullTitle": "Login page shows username, password, and submit fields",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 55,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "shows an error on invalid credentials",
+      "fullTitle": "Login page shows an error on invalid credentials",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 472,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "redirects an unauthenticated visit to a protected route to /login",
+      "fullTitle": "Login page redirects an unauthenticated visit to a protected route to /login",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/public/login.spec.ts",
+      "duration": 40,
+      "currentRetry": 0,
+      "speed": "medium",
+      "err": {}
+    },
+    {
+      "title": "admin sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching admin sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 1209,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching mkrmpotic sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 542,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "sivanovic sees the dashboard translated in all 3 supported languages",
+      "fullTitle": "Language switching sivanovic sees the dashboard translated in all 3 supported languages",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 536,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "locale persists across navigation without a ?lang= param",
+      "fullTitle": "Language persistence locale persists across navigation without a ?lang= param",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 591,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin sees the course list page translated",
+      "fullTitle": "Content-bearing page localization admin sees the course list page translated",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 593,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student sees the course materials page translated",
+      "fullTitle": "Content-bearing page localization student sees the course materials page translated",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/localization.spec.ts",
+      "duration": 539,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "admin publishes content, then a student can view it",
+      "fullTitle": "Student course content viewing admin publishes content, then a student can view it",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/shared/student-content.spec.ts",
+      "duration": 1851,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can enroll in an available course",
+      "fullTitle": "Student course enrollment can enroll in an available course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/courses.spec.ts",
+      "duration": 316,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "can drop an enrolled course",
+      "fullTitle": "Student course enrollment can drop an enrolled course",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/courses.spec.ts",
+      "duration": 228,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin dashboard (/admin/dashboard)",
+      "fullTitle": "Student permissions student is blocked from the admin dashboard (/admin/dashboard)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 1012,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin course list (/admin/courses)",
+      "fullTitle": "Student permissions student is blocked from the admin course list (/admin/courses)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 385,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin user management (/admin/users)",
+      "fullTitle": "Student permissions student is blocked from the admin user management (/admin/users)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 358,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the admin schedule (/admin/schedule)",
+      "fullTitle": "Student permissions student is blocked from the admin schedule (/admin/schedule)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 357,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor course list (/professor/courses)",
+      "fullTitle": "Student permissions student is blocked from the professor course list (/professor/courses)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 292,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    },
+    {
+      "title": "student is blocked from the professor schedule (/professor/schedule)",
+      "fullTitle": "Student permissions student is blocked from the professor schedule (/professor/schedule)",
+      "file": "/home/runner/work/Mater_thesis_final_project/Mater_thesis_final_project/Selenium-masters-thesis-code/tests/student/permissions.spec.ts",
+      "duration": 362,
+      "currentRetry": 0,
+      "speed": "slow",
+      "err": {}
+    }
+  ]
+}
