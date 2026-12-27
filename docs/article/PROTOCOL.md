@@ -84,6 +84,9 @@ CI run: batch C, the CI part of RQ4.
   In `ci-pilot-1` every Selenium test failed: Selenium Manager chose the machine's
   own ChromeDriver 159 for Chromium 151. The runner now ignores installed drivers
   and stops if browser and driver versions differ. The suites did not change.
+  In `ci-pilot-2` all 8 variants passed 42/42; its S3 warm-up run failed in one
+  hook (ChromeDriver "unknown error" while a page was being replaced). The suites stay
+  as they are, and warm-up results are kept in `warmup.jsonl`, outside the analysis.
 
 **Scope of this registration:** batches A and B on the local machine and batch C
 on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
