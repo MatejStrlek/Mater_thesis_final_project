@@ -4,7 +4,7 @@
 `study-v1` marks the measured code in both repos. No main-study run was made
 before these tags. The thresholds were drafted (commit 28cae91) before the
 six-variant pilot described below and were not changed after it. Each tag
-`protocol-v1` to `protocol-v4` holds the text as it was at that point; later
+`protocol-v1` to `protocol-v5` holds the text as it was at that point; later
 edits for wording do not change what was registered.
 
 **Amendment 1, 2026-12-25** (tag `protocol-v2`), made after seeing the results of
@@ -110,8 +110,20 @@ Added after seeing the results, so not registered:
 - **Time limit for later batches.** A run still going after 20 minutes is ended and
   recorded as failed (`timedOut`), so a frozen run stays in the data.
 
-**Scope of this registration:** batches A and B on the local machine and batch C
-on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
+**Amendment 4, 2026-12-27** (tag `protocol-v5`), made after seeing batch C and before
+its repeat: batch D (tag `ci-batch-2`) runs batch C again to check that its results
+reproduce.
+
+- **Same as batch C:** suites, workflow, 30 blocks, seed, run order, versions, warm-up
+  runs, analysis and thresholds. GitHub assigns the machines, so CPU models may differ.
+- **Different:** the time limit of 20 minutes per run, and helper code of the runner
+  moved to shared files.
+- **Reporting.** Batch C stays the CI data set that answers RQ4. Batch D is reported
+  beside it whatever it shows, and the two are not pooled. Compared are the three H1
+  verdicts and directions, H1b, H2, and the number of failed runs per framework.
+
+**Scope of this registration:** batches A and B on the local machine and batches C
+and D on CI: S0-S3, P0-P3 (S3 and P3 not in batch A).
 S-initial, the headless shell, 4 workers and the second application
 are later batches. Each is added here before it runs, and each repeats the
 variants it is compared with.
